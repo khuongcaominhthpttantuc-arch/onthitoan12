@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ĐỀ KIỂM TRA CUỐI HỌC KỲ I - TOÁN 12 - MÃ ĐỀ 2604 - Bài giảng</title>
+<style>:root{--m:#2D7FF9}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{--n:#1C7378;margin:0;background:color-mix(in srgb,var(--m) 13%,#fff);color:#1E1A1B;font:17px/1.65 "Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+body.luyen-tap{--n:#2C5D96}body.lam-bai{--n:#BA3A2C}body.trinh-chieu{--n:#8D3567}
+.khung{max-width:900px;margin:0 auto;padding:0 14px}
+.dau{position:sticky;top:0;z-index:20;background:var(--n);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.dau .khung{display:flex;align-items:center;gap:10px;min-height:54px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.dau h1{font-size:1.02rem;margin:0;flex:1 1 12em;line-height:1.3}
+.ve{color:#fff;text-decoration:none;font-size:1.4rem;padding:2px 8px}
+#cong-cu{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #E0A100;outline-offset:1px}
+#cong-cu button{background:rgba(255,255,255,.17);color:#fff;border:1px solid rgba(255,255,255,.5);border-radius:8px;padding:4px 11px;font-size:.88rem;min-height:34px}
+#cong-cu button[aria-pressed=true]{background:#fff;color:var(--n)}
+.dongho{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.15rem}
+.phan{font-size:1.05rem;margin:26px 0 8px;color:var(--n)}
+.cau{background:#fff;border:1px solid color-mix(in srgb,var(--m) 40%,#ddd);border-radius:14px;padding:12px 16px 14px;margin:12px 0;scroll-margin-top:80px}
+.cau header{display:flex;gap:10px;align-items:center;margin-bottom:4px}
+.so{font-weight:700;color:var(--n)}
+.muc{font-size:.76rem;border-radius:20px;padding:1px 10px;background:#eef;color:#334}
+.mN{background:#E3F4E6;color:#1D5A2A}.mH{background:#E3EEFB;color:#1E4B7E}.mV{background:#FDF0D8;color:#7A4B00}.mC{background:#FBE3E0;color:#8E261B}
+.hinh{display:block;text-align:center;margin:10px 0;overflow-x:auto}
+.hinh svg,.hinh img{max-width:100%;height:auto;display:inline-block;vertical-align:middle}
+.p .hinh{margin:0}
+.kem{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.kem>div:last-child{max-width:min(360px,44vw)}
+.giua{text-align:center}.cuon{display:block;overflow-x:auto;margin:10px 0}
+.bang{border-collapse:collapse;margin:0 auto}.bang td{border:1px solid #9aa;padding:4px 10px;text-align:center}
+.rieng{list-style:none}
+.pa{display:grid;gap:8px;margin-top:10px}.cot4{grid-template-columns:repeat(4,1fr)}.cot2{grid-template-columns:1fr 1fr}
+.p{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;color:inherit;border:1.5px solid #c9d3d6;border-radius:10px;padding:8px 12px;min-height:46px;min-width:0}
+.p>span{min-width:0;overflow-x:auto;overflow-y:hidden;flex:1}
+.p>b{flex:none;width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#eef2f3;font-size:.88rem}
+.p.chon,.nut2 .chon{border-color:var(--n);background:color-mix(in srgb,var(--n) 12%,#fff)}.p.chon>b{background:var(--n);color:#fff}
+.dung{border-color:#217A3A!important;background:#E4F5E8!important;color:#124a22!important}.sai{border-color:#B3261E!important;background:#FBE5E3!important;color:#7c1711!important}
+.y{display:flex;gap:12px;align-items:center;justify-content:space-between;border-top:1px solid #e3e8ea;padding:8px 0}.y>span:first-child{min-width:0;overflow-x:auto;overflow-y:hidden}
+.nut2{display:flex;gap:6px;flex:none}.nut2 button{border:1.5px solid #c9d3d6;background:#fff;color:inherit;border-radius:8px;min-width:58px;min-height:40px}
+.ngan{margin-top:10px}.ngan input{width:9em;font-size:1.1rem;padding:6px 10px;border:1.5px solid #9fb0b4;border-radius:8px;text-align:center}
+.tl{width:100%;margin-top:10px;border:1.5px solid #9fb0b4;border-radius:8px;padding:8px}
+.cc{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.cc button,.nutto{border:1.5px solid var(--n);color:var(--n);background:#fff;border-radius:8px;padding:5px 13px;font-size:.92rem;min-height:38px}
+.cc .kt,.nutto{background:var(--n);color:#fff}
+.bao{margin:8px 0 0;font-weight:600}.bao:empty{display:none}
+.lg{margin-top:10px;padding:10px 14px;border-radius:10px;background:#F6F8F2;border:1px solid #d9e0cc;overflow-x:auto}
+.loi-hinh{color:#B3261E}
+mjx-container[display=true]{overflow-x:auto;overflow-y:hidden;max-width:100%}
+.bangso{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}.bangso button{min-width:40px;height:38px;border-radius:8px;border:1.5px solid #c9d3d6;background:#fff;color:inherit}.bangso .day{background:color-mix(in srgb,var(--n) 18%,#fff);border-color:var(--n)}.bangso .nay{outline:3px solid var(--n);outline-offset:1px}
+.bangso i{font-style:normal;align-self:center;font-weight:700;color:var(--n);margin:0 2px 0 6px}
+.dieu{display:flex;justify-content:space-between;gap:10px;margin:14px 0}
+.the{background:#fff;border-radius:14px;padding:18px;margin:18px 0;border:1px solid #d5dfe1}.the h2{margin-top:0}.the label{display:block;margin:10px 0;font-weight:600}.the input{display:block;width:100%;padding:9px 12px;border:1.5px solid #9fb0b4;border-radius:8px;font-weight:400;margin-top:4px}
+.diem{font-size:2rem;font-weight:800;color:var(--n);margin:.2em 0}
+footer{text-align:center;color:#566;font-size:.9rem;padding:20px 14px 34px}
+/* trình chiếu */
+body.trinh-chieu{--co:1.5;overflow:hidden;background:#fff}
+.trinh-chieu footer,.trinh-chieu .phan{display:none}
+.trinh-chieu #than{max-width:none;padding:0 3vw;height:calc(100dvh - 60px);overflow:auto;position:relative}
+.trinh-chieu .dau .khung{max-width:none}
+.trinh-chieu .cau{display:none;border:0;border-radius:0;font-size:calc(17px*var(--co));padding:12px 0 70px;max-width:1500px;margin:0 auto}
+.trinh-chieu .cau.nay{display:block}
+.trinh-chieu .cc button,.trinh-chieu .muc{font-size:1rem}
+.trinh-chieu .cc{position:relative;z-index:6}
+.trinh-chieu .p>b{width:1.7em;height:1.7em}
+#ve{position:absolute;left:0;top:0;z-index:5;pointer-events:none;touch-action:none}#ve.bat{pointer-events:auto;cursor:crosshair}
+@media(max-width:640px){body{font-size:16px}.cot4{grid-template-columns:1fr 1fr}.cot2{grid-template-columns:1fr}.kem{grid-template-columns:1fr}.kem>div:last-child{max-width:100%}.y{flex-wrap:wrap}.cau{padding:10px 12px}.trinh-chieu .cau{font-size:calc(12.5px*var(--co))}}
+@media print{.dau,.cc,footer,.bangso,.dieu{display:none}.cau{break-inside:avoid;border:0}}
+</style>
+<script>
+window.MathJax={tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],
+macros:{heva:['\\left\\{\\begin{aligned}#1\\end{aligned}\\right.',1],hoac:['\\left[\\begin{aligned}#1\\end{aligned}\\right.',1],vv:['\\overrightarrow{#1}',1],vec:['\\overrightarrow{#1}',1],wideparen:['\\overset{\\frown}{#1}',1],parallelogram:'\\unicode{x25B1}'}},
+chtml:{mtextInheritFont:true},options:{ignoreHtmlClass:'khong-toan',enableMenu:true}};
+</script>
+<script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
+</head>
+<body class="bai-giang">
+<header class="dau"><div class="khung"><a class="ve" href="../index.html" aria-label="Về danh sách đề">←</a><h1>ĐỀ KIỂM TRA CUỐI HỌC KỲ I - TOÁN 12 - MÃ ĐỀ 2604</h1><div id="cong-cu"></div></div></header>
+<main class="khung" id="than">
+<h2 class="phan">PHẦN I. Trắc nghiệm nhiều lựa chọn</h2>
+<section class="cau" id="c1" data-n="1" data-loai="mc" data-da="C"><header><span class="so">Câu 1</span></header><div class="de">Cho hàm số $y=f(x)$ có bảng biến thiên như sau:
+<div class="giua">
+<span class="hinh"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Hình vẽ" style="width:21.55em" viewBox="0 0 235.98 82.91">
+<defs>
+<g>
+<g id="hfe67aba21d-glyph-0-0">
+<path d="M 3.328125 -3 C 3.390625 -3.265625 3.609375 -4.1875 4.3125 -4.1875 C 4.359375 -4.1875 4.59375 -4.1875 4.8125 -4.046875 C 4.53125 -4 4.328125 -3.75 4.328125 -3.515625 C 4.328125 -3.359375 4.4375 -3.171875 4.703125 -3.171875 C 4.921875 -3.171875 5.25 -3.34375 5.25 -3.75 C 5.25 -4.265625 4.65625 -4.40625 4.3125 -4.40625 C 3.75 -4.40625 3.390625 -3.875 3.28125 -3.640625 C 3.03125 -4.296875 2.484375 -4.40625 2.203125 -4.40625 C 1.171875 -4.40625 0.59375 -3.109375 0.59375 -2.859375 C 0.59375 -2.765625 0.703125 -2.765625 0.71875 -2.765625 C 0.796875 -2.765625 0.828125 -2.78125 0.84375 -2.875 C 1.1875 -3.9375 1.84375 -4.1875 2.1875 -4.1875 C 2.375 -4.1875 2.71875 -4.09375 2.71875 -3.515625 C 2.71875 -3.203125 2.546875 -2.53125 2.1875 -1.140625 C 2.015625 -0.53125 1.671875 -0.109375 1.234375 -0.109375 C 1.171875 -0.109375 0.953125 -0.109375 0.734375 -0.234375 C 0.984375 -0.28125 1.203125 -0.5 1.203125 -0.78125 C 1.203125 -1.046875 0.984375 -1.125 0.84375 -1.125 C 0.53125 -1.125 0.28125 -0.859375 0.28125 -0.546875 C 0.28125 -0.09375 0.78125 0.109375 1.21875 0.109375 C 1.875 0.109375 2.234375 -0.59375 2.265625 -0.640625 C 2.390625 -0.28125 2.75 0.109375 3.34375 0.109375 C 4.375 0.109375 4.9375 -1.171875 4.9375 -1.421875 C 4.9375 -1.515625 4.84375 -1.515625 4.8125 -1.515625 C 4.734375 -1.515625 4.703125 -1.484375 4.6875 -1.40625 C 4.359375 -0.34375 3.6875 -0.109375 3.359375 -0.109375 C 2.96875 -0.109375 2.8125 -0.421875 2.8125 -0.765625 C 2.8125 -0.984375 2.875 -1.203125 2.984375 -1.640625 Z M 3.328125 -3 "/>
+</g>
+<g id="hfe67aba21d-glyph-0-1">
+<path d="M 4.84375 -3.796875 C 4.875 -3.9375 4.875 -3.953125 4.875 -4.015625 C 4.875 -4.203125 4.734375 -4.296875 4.59375 -4.296875 C 4.484375 -4.296875 4.328125 -4.234375 4.234375 -4.078125 C 4.21875 -4.03125 4.140625 -3.71875 4.09375 -3.546875 C 4.03125 -3.28125 3.96875 -3.015625 3.90625 -2.75 L 3.453125 -0.953125 C 3.40625 -0.8125 2.984375 -0.109375 2.328125 -0.109375 C 1.828125 -0.109375 1.71875 -0.546875 1.71875 -0.921875 C 1.71875 -1.375 1.875 -1.984375 2.21875 -2.859375 C 2.375 -3.28125 2.421875 -3.390625 2.421875 -3.578125 C 2.421875 -4.03125 2.09375 -4.40625 1.609375 -4.40625 C 0.65625 -4.40625 0.28125 -2.953125 0.28125 -2.859375 C 0.28125 -2.765625 0.390625 -2.765625 0.40625 -2.765625 C 0.5 -2.765625 0.515625 -2.78125 0.5625 -2.953125 C 0.84375 -3.875 1.234375 -4.1875 1.578125 -4.1875 C 1.65625 -4.1875 1.828125 -4.1875 1.828125 -3.859375 C 1.828125 -3.609375 1.71875 -3.359375 1.65625 -3.171875 C 1.25 -2.109375 1.078125 -1.546875 1.078125 -1.078125 C 1.078125 -0.1875 1.703125 0.109375 2.296875 0.109375 C 2.671875 0.109375 3.015625 -0.0625 3.296875 -0.34375 C 3.171875 0.171875 3.046875 0.671875 2.640625 1.1875 C 2.390625 1.53125 2.015625 1.828125 1.546875 1.828125 C 1.40625 1.828125 0.96875 1.796875 0.796875 1.40625 C 0.953125 1.40625 1.078125 1.40625 1.21875 1.28125 C 1.328125 1.1875 1.421875 1.0625 1.421875 0.875 C 1.421875 0.5625 1.15625 0.53125 1.0625 0.53125 C 0.828125 0.53125 0.5 0.6875 0.5 1.171875 C 0.5 1.671875 0.9375 2.046875 1.546875 2.046875 C 2.578125 2.046875 3.609375 1.140625 3.875 0.015625 Z M 4.84375 -3.796875 "/>
+</g>
+<g id="hfe67aba21d-glyph-1-0">
+<path d="M 2.015625 -3.296875 C 2.078125 -3.40625 2.078125 -3.46875 2.078125 -3.515625 C 2.078125 -3.734375 1.890625 -3.890625 1.671875 -3.890625 C 1.40625 -3.890625 1.328125 -3.671875 1.296875 -3.5625 L 0.375 -0.546875 C 0.359375 -0.53125 0.328125 -0.453125 0.328125 -0.4375 C 0.328125 -0.359375 0.546875 -0.28125 0.609375 -0.28125 C 0.65625 -0.28125 0.65625 -0.296875 0.703125 -0.40625 Z M 2.015625 -3.296875 "/>
+</g>
+<g id="hfe67aba21d-glyph-2-0">
+<path d="M 6.5625 -2.296875 C 6.734375 -2.296875 6.90625 -2.296875 6.90625 -2.484375 C 6.90625 -2.6875 6.734375 -2.6875 6.5625 -2.6875 L 1.171875 -2.6875 C 1 -2.6875 0.828125 -2.6875 0.828125 -2.484375 C 0.828125 -2.296875 1 -2.296875 1.171875 -2.296875 Z M 6.5625 -2.296875 "/>
+</g>
+<g id="hfe67aba21d-glyph-2-1">
+<path d="M 5.0625 -2.703125 C 4.515625 -3.375 4.40625 -3.515625 4.09375 -3.765625 C 3.53125 -4.21875 2.96875 -4.40625 2.46875 -4.40625 C 1.296875 -4.40625 0.546875 -3.296875 0.546875 -2.140625 C 0.546875 -1 1.28125 0.109375 2.421875 0.109375 C 3.578125 0.109375 4.40625 -0.796875 4.890625 -1.59375 C 5.421875 -0.921875 5.546875 -0.765625 5.859375 -0.515625 C 6.40625 -0.0625 6.96875 0.109375 7.46875 0.109375 C 8.640625 0.109375 9.390625 -0.984375 9.390625 -2.15625 C 9.390625 -3.296875 8.65625 -4.40625 7.515625 -4.40625 C 6.375 -4.40625 5.546875 -3.5 5.0625 -2.703125 Z M 5.3125 -2.359375 C 5.71875 -3.078125 6.453125 -4.078125 7.578125 -4.078125 C 8.640625 -4.078125 9.171875 -3.046875 9.171875 -2.15625 C 9.171875 -1.171875 8.515625 -0.375 7.640625 -0.375 C 7.0625 -0.375 6.609375 -0.78125 6.40625 -1 C 6.15625 -1.265625 5.921875 -1.578125 5.3125 -2.359375 Z M 4.625 -1.9375 C 4.21875 -1.21875 3.484375 -0.203125 2.359375 -0.203125 C 1.296875 -0.203125 0.765625 -1.25 0.765625 -2.140625 C 0.765625 -3.109375 1.4375 -3.921875 2.3125 -3.921875 C 2.890625 -3.921875 3.328125 -3.5 3.546875 -3.296875 C 3.796875 -3.03125 4.015625 -2.71875 4.625 -1.9375 Z M 4.625 -1.9375 "/>
+</g>
+<g id="hfe67aba21d-glyph-3-0">
+<path d="M 4.578125 -3.1875 C 4.578125 -3.984375 4.53125 -4.78125 4.1875 -5.515625 C 3.71875 -6.46875 2.90625 -6.625 2.484375 -6.625 C 1.890625 -6.625 1.171875 -6.375 0.75 -5.4375 C 0.4375 -4.75 0.390625 -3.984375 0.390625 -3.1875 C 0.390625 -2.4375 0.421875 -1.546875 0.84375 -0.78125 C 1.265625 0.015625 1.984375 0.21875 2.484375 0.21875 C 3.015625 0.21875 3.765625 0.015625 4.203125 -0.9375 C 4.53125 -1.625 4.578125 -2.40625 4.578125 -3.1875 Z M 2.484375 0 C 2.09375 0 1.5 -0.25 1.328125 -1.203125 C 1.21875 -1.796875 1.21875 -2.71875 1.21875 -3.296875 C 1.21875 -3.9375 1.21875 -4.59375 1.296875 -5.140625 C 1.484375 -6.3125 2.234375 -6.40625 2.484375 -6.40625 C 2.8125 -6.40625 3.46875 -6.234375 3.65625 -5.25 C 3.75 -4.6875 3.75 -3.9375 3.75 -3.296875 C 3.75 -2.5625 3.75 -1.875 3.640625 -1.25 C 3.5 -0.296875 2.921875 0 2.484375 0 Z M 2.484375 0 "/>
+</g>
+<g id="hfe67aba21d-glyph-3-1">
+<path d="M 2.921875 -6.375 C 2.921875 -6.609375 2.921875 -6.625 2.703125 -6.625 C 2.078125 -5.984375 1.203125 -5.984375 0.890625 -5.984375 L 0.890625 -5.6875 C 1.078125 -5.6875 1.671875 -5.6875 2.1875 -5.9375 L 2.1875 -0.78125 C 2.1875 -0.421875 2.15625 -0.3125 1.265625 -0.3125 L 0.953125 -0.3125 L 0.953125 0 C 1.296875 -0.03125 2.15625 -0.03125 2.5625 -0.03125 C 2.953125 -0.03125 3.828125 -0.03125 4.171875 0 L 4.171875 -0.3125 L 3.859375 -0.3125 C 2.953125 -0.3125 2.921875 -0.421875 2.921875 -0.78125 Z M 2.921875 -6.375 "/>
+</g>
+<g id="hfe67aba21d-glyph-3-2">
+<path d="M 4.078125 -2.296875 L 6.84375 -2.296875 C 6.984375 -2.296875 7.171875 -2.296875 7.171875 -2.484375 C 7.171875 -2.6875 6.984375 -2.6875 6.84375 -2.6875 L 4.078125 -2.6875 L 4.078125 -5.46875 C 4.078125 -5.609375 4.078125 -5.796875 3.875 -5.796875 C 3.671875 -5.796875 3.671875 -5.609375 3.671875 -5.46875 L 3.671875 -2.6875 L 0.890625 -2.6875 C 0.75 -2.6875 0.5625 -2.6875 0.5625 -2.484375 C 0.5625 -2.296875 0.75 -2.296875 0.890625 -2.296875 L 3.671875 -2.296875 L 3.671875 0.5 C 3.671875 0.640625 3.671875 0.828125 3.875 0.828125 C 4.078125 0.828125 4.078125 0.640625 4.078125 0.5 Z M 4.078125 -2.296875 "/>
+</g>
+<g id="hfe67aba21d-glyph-3-3">
+<path d="M 1.265625 -0.765625 L 2.3125 -1.796875 C 3.875 -3.171875 4.46875 -3.703125 4.46875 -4.703125 C 4.46875 -5.828125 3.578125 -6.625 2.359375 -6.625 C 1.234375 -6.625 0.5 -5.71875 0.5 -4.828125 C 0.5 -4.265625 1 -4.265625 1.03125 -4.265625 C 1.1875 -4.265625 1.546875 -4.390625 1.546875 -4.796875 C 1.546875 -5.0625 1.359375 -5.3125 1.015625 -5.3125 C 0.9375 -5.3125 0.921875 -5.3125 0.890625 -5.3125 C 1.109375 -5.953125 1.65625 -6.3125 2.234375 -6.3125 C 3.140625 -6.3125 3.5625 -5.515625 3.5625 -4.703125 C 3.5625 -3.90625 3.0625 -3.109375 2.515625 -2.5 L 0.609375 -0.375 C 0.5 -0.265625 0.5 -0.234375 0.5 0 L 4.1875 0 L 4.46875 -1.734375 L 4.21875 -1.734375 C 4.171875 -1.4375 4.09375 -1 4 -0.84375 C 3.9375 -0.765625 3.28125 -0.765625 3.0625 -0.765625 Z M 1.265625 -0.765625 "/>
+</g>
+</g>
+</defs>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-0-0" x="16.032676" y="13.819998"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-0-1" x="14.861947" y="31.44087"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-1-0" x="20.098263" y="27.82979"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-0-1" x="16.257432" y="59.574331"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 31.180534 -0.00104959 L 31.180534 -76.537166 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00171555 -17.007772 L 229.610543 -17.007772 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00171555 -34.018405 L 229.610543 -34.018405 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-2-0" x="39.761918" y="14.165623"/>
+<use xlink:href="#hfe67aba21d-glyph-2-1" x="47.494464" y="14.165623"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-0" x="102.75254" y="14.883843"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-1" x="159.385065" y="14.883843"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-2" x="209.658493" y="14.165623"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-2-1" x="217.39909" y="14.165623"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-2" x="73.053779" y="31.155181"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-0" x="102.75254" y="31.8744"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-2-0" x="129.686303" y="31.155181"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-0" x="159.385065" y="31.8744"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-2" x="186.318828" y="31.155181"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 37.773438 75.65625 L 59.445312 75.65625 L 59.445312 65.039062 L 37.773438 65.039062 Z M 37.773438 75.65625 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-2-0" x="39.761918" y="72.835936"/>
+<use xlink:href="#hfe67aba21d-glyph-2-1" x="47.494464" y="72.835936"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 37.773438 75.65625 L 59.445312 75.65625 L 59.445312 65.039062 L 37.773438 65.039062 Z M 37.773438 75.65625 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-2-0" x="39.761918" y="72.835936"/>
+<use xlink:href="#hfe67aba21d-glyph-2-1" x="47.494464" y="72.835936"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 100.761719 51.539062 L 109.71875 51.539062 L 109.71875 41.144531 L 100.761719 41.144531 Z M 100.761719 51.539062 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-3" x="102.75254" y="49.547216"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 100.761719 51.539062 L 109.71875 51.539062 L 109.71875 41.144531 L 100.761719 41.144531 Z M 100.761719 51.539062 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-3" x="102.75254" y="49.547216"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 60.032131 -61.01643 L 91.538952 -47.658195 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 96.9375 49.859375 C 95.945312 50.0625 94.140625 50.394531 92.691406 50.039062 C 94.035156 50.65625 94.347656 51.390625 93.855469 52.785156 C 94.605469 51.496094 96.101562 50.429688 96.9375 49.859375 Z M 96.9375 49.859375 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 153.523438 75.65625 L 170.222656 75.65625 L 170.222656 64.433594 L 153.523438 64.433594 Z M 153.523438 75.65625 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-2-0" x="155.514267" y="72.835936"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-1" x="163.254864" y="72.835936"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 153.523438 75.65625 L 170.222656 75.65625 L 170.222656 64.433594 L 153.523438 64.433594 Z M 153.523438 75.65625 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-2-0" x="155.514267" y="72.835936"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-1" x="163.254864" y="72.835936"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 110.364052 -46.684483 L 144.350123 -60.910846 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 149.699219 64.949219 C 148.855469 64.382812 147.359375 63.324219 146.601562 62.035156 C 147.097656 63.429688 146.789062 64.164062 145.449219 64.789062 C 146.898438 64.425781 148.703125 64.75 149.699219 64.949219 Z M 149.699219 64.949219 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 207.667969 51.757812 L 229.339844 51.757812 L 229.339844 41.144531 L 207.667969 41.144531 Z M 207.667969 51.757812 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-2" x="209.658493" y="48.938876"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-2-1" x="217.39909" y="48.938876"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 207.667969 51.757812 L 229.339844 51.757812 L 229.339844 41.144531 L 207.667969 41.144531 Z M 207.667969 51.757812 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-3-2" x="209.658493" y="48.938876"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#hfe67aba21d-glyph-2-1" x="217.39909" y="48.938876"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 170.929726 -61.857185 L 198.549518 -50.348612 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 203.839844 52.558594 C 202.84375 52.757812 201.039062 53.078125 199.59375 52.710938 C 200.933594 53.335938 201.238281 54.074219 200.742188 55.464844 C 201.5 54.179688 203 53.125 203.839844 52.558594 Z M 203.839844 52.558594 "/>
+</svg>
+</span>
+</div>
+Hàm số đã cho đồng biến trên khoảng nào dưới đây?</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$(0;1)$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$(0;+\infty)$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$(-\infty;0)$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$(-1;+\infty)$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hàm số $y=f(x)$ có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[nocadre,lgt=1.1,espcl=2.0]{$x$/.6,$y&#x27;$/.6,$y$/1.5}{$-\infty$,$0$,$1$,$+\infty$}
+\tkzTabLine{,+,0,-,0,+,}
+\tkzTabVar{-/$-\infty$,+/$2$,-/$-1$,+/$+\infty$}
+\end{tikzpicture}
+\end{center}
+Hàm số đã cho đồng biến trên khoảng nào dưới đây?
+\choice{$(0;1)$}{$(0;+\infty)$}{\True $(-\infty;0)$}{$(-1;+\infty)$}
+\loigiai{Dựa vào bảng biến thiên, $f&#x27;(x)&gt;0$ trên $(-\infty;0)$ và $(1;+\infty)$. Trong các phương án, chỉ có $(-\infty;0)$ phù hợp.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Dựa vào bảng biến thiên, $f'(x)&gt;0$ trên $(-\infty;0)$ và $(1;+\infty)$. Trong các phương án, chỉ có $(-\infty;0)$ phù hợp.</div></section>
+<section class="cau" id="c2" data-n="2" data-loai="mc" data-da="D"><header><span class="so">Câu 2</span></header><div class="de">Cho hàm số $y=f(x)$ xác định và liên tục trên $\mathbb R$, có bảng biến thiên như sau:
+<div class="giua">
+<span class="hinh"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Hình vẽ" style="width:21.55em" viewBox="0 0 235.98 82.91">
+<defs>
+<g>
+<g id="h93bcf5aece-glyph-0-0">
+<path d="M 3.328125 -3 C 3.390625 -3.265625 3.609375 -4.1875 4.3125 -4.1875 C 4.359375 -4.1875 4.59375 -4.1875 4.8125 -4.046875 C 4.53125 -4 4.328125 -3.75 4.328125 -3.515625 C 4.328125 -3.359375 4.4375 -3.171875 4.703125 -3.171875 C 4.921875 -3.171875 5.25 -3.34375 5.25 -3.75 C 5.25 -4.265625 4.65625 -4.40625 4.3125 -4.40625 C 3.75 -4.40625 3.390625 -3.875 3.28125 -3.640625 C 3.03125 -4.296875 2.484375 -4.40625 2.203125 -4.40625 C 1.171875 -4.40625 0.59375 -3.109375 0.59375 -2.859375 C 0.59375 -2.765625 0.703125 -2.765625 0.71875 -2.765625 C 0.796875 -2.765625 0.828125 -2.78125 0.84375 -2.875 C 1.1875 -3.9375 1.84375 -4.1875 2.1875 -4.1875 C 2.375 -4.1875 2.71875 -4.09375 2.71875 -3.515625 C 2.71875 -3.203125 2.546875 -2.53125 2.1875 -1.140625 C 2.015625 -0.53125 1.671875 -0.109375 1.234375 -0.109375 C 1.171875 -0.109375 0.953125 -0.109375 0.734375 -0.234375 C 0.984375 -0.28125 1.203125 -0.5 1.203125 -0.78125 C 1.203125 -1.046875 0.984375 -1.125 0.84375 -1.125 C 0.53125 -1.125 0.28125 -0.859375 0.28125 -0.546875 C 0.28125 -0.09375 0.78125 0.109375 1.21875 0.109375 C 1.875 0.109375 2.234375 -0.59375 2.265625 -0.640625 C 2.390625 -0.28125 2.75 0.109375 3.34375 0.109375 C 4.375 0.109375 4.9375 -1.171875 4.9375 -1.421875 C 4.9375 -1.515625 4.84375 -1.515625 4.8125 -1.515625 C 4.734375 -1.515625 4.703125 -1.484375 4.6875 -1.40625 C 4.359375 -0.34375 3.6875 -0.109375 3.359375 -0.109375 C 2.96875 -0.109375 2.8125 -0.421875 2.8125 -0.765625 C 2.8125 -0.984375 2.875 -1.203125 2.984375 -1.640625 Z M 3.328125 -3 "/>
+</g>
+<g id="h93bcf5aece-glyph-0-1">
+<path d="M 4.84375 -3.796875 C 4.875 -3.9375 4.875 -3.953125 4.875 -4.015625 C 4.875 -4.203125 4.734375 -4.296875 4.59375 -4.296875 C 4.484375 -4.296875 4.328125 -4.234375 4.234375 -4.078125 C 4.21875 -4.03125 4.140625 -3.71875 4.09375 -3.546875 C 4.03125 -3.28125 3.96875 -3.015625 3.90625 -2.75 L 3.453125 -0.953125 C 3.40625 -0.8125 2.984375 -0.109375 2.328125 -0.109375 C 1.828125 -0.109375 1.71875 -0.546875 1.71875 -0.921875 C 1.71875 -1.375 1.875 -1.984375 2.21875 -2.859375 C 2.375 -3.28125 2.421875 -3.390625 2.421875 -3.578125 C 2.421875 -4.03125 2.09375 -4.40625 1.609375 -4.40625 C 0.65625 -4.40625 0.28125 -2.953125 0.28125 -2.859375 C 0.28125 -2.765625 0.390625 -2.765625 0.40625 -2.765625 C 0.5 -2.765625 0.515625 -2.78125 0.5625 -2.953125 C 0.84375 -3.875 1.234375 -4.1875 1.578125 -4.1875 C 1.65625 -4.1875 1.828125 -4.1875 1.828125 -3.859375 C 1.828125 -3.609375 1.71875 -3.359375 1.65625 -3.171875 C 1.25 -2.109375 1.078125 -1.546875 1.078125 -1.078125 C 1.078125 -0.1875 1.703125 0.109375 2.296875 0.109375 C 2.671875 0.109375 3.015625 -0.0625 3.296875 -0.34375 C 3.171875 0.171875 3.046875 0.671875 2.640625 1.1875 C 2.390625 1.53125 2.015625 1.828125 1.546875 1.828125 C 1.40625 1.828125 0.96875 1.796875 0.796875 1.40625 C 0.953125 1.40625 1.078125 1.40625 1.21875 1.28125 C 1.328125 1.1875 1.421875 1.0625 1.421875 0.875 C 1.421875 0.5625 1.15625 0.53125 1.0625 0.53125 C 0.828125 0.53125 0.5 0.6875 0.5 1.171875 C 0.5 1.671875 0.9375 2.046875 1.546875 2.046875 C 2.578125 2.046875 3.609375 1.140625 3.875 0.015625 Z M 4.84375 -3.796875 "/>
+</g>
+<g id="h93bcf5aece-glyph-1-0">
+<path d="M 2.015625 -3.296875 C 2.078125 -3.40625 2.078125 -3.46875 2.078125 -3.515625 C 2.078125 -3.734375 1.890625 -3.890625 1.671875 -3.890625 C 1.40625 -3.890625 1.328125 -3.671875 1.296875 -3.5625 L 0.375 -0.546875 C 0.359375 -0.53125 0.328125 -0.453125 0.328125 -0.4375 C 0.328125 -0.359375 0.546875 -0.28125 0.609375 -0.28125 C 0.65625 -0.28125 0.65625 -0.296875 0.703125 -0.40625 Z M 2.015625 -3.296875 "/>
+</g>
+<g id="h93bcf5aece-glyph-2-0">
+<path d="M 6.5625 -2.296875 C 6.734375 -2.296875 6.90625 -2.296875 6.90625 -2.484375 C 6.90625 -2.6875 6.734375 -2.6875 6.5625 -2.6875 L 1.171875 -2.6875 C 1 -2.6875 0.828125 -2.6875 0.828125 -2.484375 C 0.828125 -2.296875 1 -2.296875 1.171875 -2.296875 Z M 6.5625 -2.296875 "/>
+</g>
+<g id="h93bcf5aece-glyph-2-1">
+<path d="M 5.0625 -2.703125 C 4.515625 -3.375 4.40625 -3.515625 4.09375 -3.765625 C 3.53125 -4.21875 2.96875 -4.40625 2.46875 -4.40625 C 1.296875 -4.40625 0.546875 -3.296875 0.546875 -2.140625 C 0.546875 -1 1.28125 0.109375 2.421875 0.109375 C 3.578125 0.109375 4.40625 -0.796875 4.890625 -1.59375 C 5.421875 -0.921875 5.546875 -0.765625 5.859375 -0.515625 C 6.40625 -0.0625 6.96875 0.109375 7.46875 0.109375 C 8.640625 0.109375 9.390625 -0.984375 9.390625 -2.15625 C 9.390625 -3.296875 8.65625 -4.40625 7.515625 -4.40625 C 6.375 -4.40625 5.546875 -3.5 5.0625 -2.703125 Z M 5.3125 -2.359375 C 5.71875 -3.078125 6.453125 -4.078125 7.578125 -4.078125 C 8.640625 -4.078125 9.171875 -3.046875 9.171875 -2.15625 C 9.171875 -1.171875 8.515625 -0.375 7.640625 -0.375 C 7.0625 -0.375 6.609375 -0.78125 6.40625 -1 C 6.15625 -1.265625 5.921875 -1.578125 5.3125 -2.359375 Z M 4.625 -1.9375 C 4.21875 -1.21875 3.484375 -0.203125 2.359375 -0.203125 C 1.296875 -0.203125 0.765625 -1.25 0.765625 -2.140625 C 0.765625 -3.109375 1.4375 -3.921875 2.3125 -3.921875 C 2.890625 -3.921875 3.328125 -3.5 3.546875 -3.296875 C 3.796875 -3.03125 4.015625 -2.71875 4.625 -1.9375 Z M 4.625 -1.9375 "/>
+</g>
+<g id="h93bcf5aece-glyph-3-0">
+<path d="M 2.921875 -6.375 C 2.921875 -6.609375 2.921875 -6.625 2.703125 -6.625 C 2.078125 -5.984375 1.203125 -5.984375 0.890625 -5.984375 L 0.890625 -5.6875 C 1.078125 -5.6875 1.671875 -5.6875 2.1875 -5.9375 L 2.1875 -0.78125 C 2.1875 -0.421875 2.15625 -0.3125 1.265625 -0.3125 L 0.953125 -0.3125 L 0.953125 0 C 1.296875 -0.03125 2.15625 -0.03125 2.5625 -0.03125 C 2.953125 -0.03125 3.828125 -0.03125 4.171875 0 L 4.171875 -0.3125 L 3.859375 -0.3125 C 2.953125 -0.3125 2.921875 -0.421875 2.921875 -0.78125 Z M 2.921875 -6.375 "/>
+</g>
+<g id="h93bcf5aece-glyph-3-1">
+<path d="M 1.265625 -0.765625 L 2.3125 -1.796875 C 3.875 -3.171875 4.46875 -3.703125 4.46875 -4.703125 C 4.46875 -5.828125 3.578125 -6.625 2.359375 -6.625 C 1.234375 -6.625 0.5 -5.71875 0.5 -4.828125 C 0.5 -4.265625 1 -4.265625 1.03125 -4.265625 C 1.1875 -4.265625 1.546875 -4.390625 1.546875 -4.796875 C 1.546875 -5.0625 1.359375 -5.3125 1.015625 -5.3125 C 0.9375 -5.3125 0.921875 -5.3125 0.890625 -5.3125 C 1.109375 -5.953125 1.65625 -6.3125 2.234375 -6.3125 C 3.140625 -6.3125 3.5625 -5.515625 3.5625 -4.703125 C 3.5625 -3.90625 3.0625 -3.109375 2.515625 -2.5 L 0.609375 -0.375 C 0.5 -0.265625 0.5 -0.234375 0.5 0 L 4.1875 0 L 4.46875 -1.734375 L 4.21875 -1.734375 C 4.171875 -1.4375 4.09375 -1 4 -0.84375 C 3.9375 -0.765625 3.28125 -0.765625 3.0625 -0.765625 Z M 1.265625 -0.765625 "/>
+</g>
+<g id="h93bcf5aece-glyph-3-2">
+<path d="M 4.078125 -2.296875 L 6.84375 -2.296875 C 6.984375 -2.296875 7.171875 -2.296875 7.171875 -2.484375 C 7.171875 -2.6875 6.984375 -2.6875 6.84375 -2.6875 L 4.078125 -2.6875 L 4.078125 -5.46875 C 4.078125 -5.609375 4.078125 -5.796875 3.875 -5.796875 C 3.671875 -5.796875 3.671875 -5.609375 3.671875 -5.46875 L 3.671875 -2.6875 L 0.890625 -2.6875 C 0.75 -2.6875 0.5625 -2.6875 0.5625 -2.484375 C 0.5625 -2.296875 0.75 -2.296875 0.890625 -2.296875 L 3.671875 -2.296875 L 3.671875 0.5 C 3.671875 0.640625 3.671875 0.828125 3.875 0.828125 C 4.078125 0.828125 4.078125 0.640625 4.078125 0.5 Z M 4.078125 -2.296875 "/>
+</g>
+<g id="h93bcf5aece-glyph-3-3">
+<path d="M 4.578125 -3.1875 C 4.578125 -3.984375 4.53125 -4.78125 4.1875 -5.515625 C 3.71875 -6.46875 2.90625 -6.625 2.484375 -6.625 C 1.890625 -6.625 1.171875 -6.375 0.75 -5.4375 C 0.4375 -4.75 0.390625 -3.984375 0.390625 -3.1875 C 0.390625 -2.4375 0.421875 -1.546875 0.84375 -0.78125 C 1.265625 0.015625 1.984375 0.21875 2.484375 0.21875 C 3.015625 0.21875 3.765625 0.015625 4.203125 -0.9375 C 4.53125 -1.625 4.578125 -2.40625 4.578125 -3.1875 Z M 2.484375 0 C 2.09375 0 1.5 -0.25 1.328125 -1.203125 C 1.21875 -1.796875 1.21875 -2.71875 1.21875 -3.296875 C 1.21875 -3.9375 1.21875 -4.59375 1.296875 -5.140625 C 1.484375 -6.3125 2.234375 -6.40625 2.484375 -6.40625 C 2.8125 -6.40625 3.46875 -6.234375 3.65625 -5.25 C 3.75 -4.6875 3.75 -3.9375 3.75 -3.296875 C 3.75 -2.5625 3.75 -1.875 3.640625 -1.25 C 3.5 -0.296875 2.921875 0 2.484375 0 Z M 2.484375 0 "/>
+</g>
+</g>
+</defs>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-0-0" x="16.032676" y="13.819998"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-0-1" x="14.861947" y="31.44087"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-1-0" x="20.098263" y="27.82979"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-0-1" x="16.257432" y="59.574331"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 31.180534 -0.00104959 L 31.180534 -76.537166 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00171555 -17.007772 L 229.610543 -17.007772 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00171555 -34.018405 L 229.610543 -34.018405 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-2-0" x="39.761918" y="14.165623"/>
+<use xlink:href="#h93bcf5aece-glyph-2-1" x="47.494464" y="14.165623"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-0" x="102.75254" y="14.883843"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-1" x="159.385065" y="14.883843"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-2" x="209.658493" y="14.165623"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-2-1" x="217.39909" y="14.165623"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-2-0" x="73.053779" y="31.155181"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-3" x="102.75254" y="31.8744"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-2" x="129.686303" y="31.155181"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-3" x="159.385065" y="31.8744"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-2-0" x="186.318828" y="31.155181"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 37.773438 51.757812 L 59.445312 51.757812 L 59.445312 41.144531 L 37.773438 41.144531 Z M 37.773438 51.757812 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-2" x="39.761918" y="48.938876"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-2-1" x="47.502515" y="48.938876"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 37.773438 51.757812 L 59.445312 51.757812 L 59.445312 41.144531 L 37.773438 41.144531 Z M 37.773438 51.757812 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-2" x="39.761918" y="48.938876"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-2-1" x="47.502515" y="48.938876"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 96.890625 75.65625 L 113.589844 75.65625 L 113.589844 64.433594 L 96.890625 64.433594 Z M 96.890625 75.65625 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-2-0" x="98.882741" y="72.835936"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-1" x="106.623339" y="72.835936"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 96.890625 75.65625 L 113.589844 75.65625 L 113.589844 64.433594 L 96.890625 64.433594 Z M 96.890625 75.65625 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-2-0" x="98.882741" y="72.835936"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-1" x="106.623339" y="72.835936"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 60.036042 -49.429647 L 87.651924 -60.93822 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 93.0625 64.972656 C 92.222656 64.40625 90.722656 63.351562 89.964844 62.0625 C 90.460938 63.457031 90.15625 64.191406 88.816406 64.820312 C 90.261719 64.453125 92.070312 64.773438 93.0625 64.972656 Z M 93.0625 64.972656 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 154.90625 51.539062 L 168.839844 51.539062 L 168.839844 41.144531 L 154.90625 41.144531 Z M 154.90625 51.539062 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-0" x="156.896766" y="49.547216"/>
+<use xlink:href="#h93bcf5aece-glyph-3-3" x="161.872665" y="49.547216"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 154.90625 51.539062 L 168.839844 51.539062 L 168.839844 41.144531 L 154.90625 41.144531 Z M 154.90625 51.539062 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-3-0" x="156.896766" y="49.547216"/>
+<use xlink:href="#h93bcf5aece-glyph-3-3" x="161.872665" y="49.547216"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 114.235437 -61.833722 L 145.730526 -48.647549 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 151.078125 50.855469 C 150.085938 51.054688 148.277344 51.378906 146.832031 51.015625 C 148.171875 51.640625 148.480469 52.375 147.984375 53.769531 C 148.738281 52.480469 150.238281 51.421875 151.078125 50.855469 Z M 151.078125 50.855469 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 207.667969 75.65625 L 229.339844 75.65625 L 229.339844 65.039062 L 207.667969 65.039062 Z M 207.667969 75.65625 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-2-0" x="209.658493" y="72.835936"/>
+<use xlink:href="#h93bcf5aece-glyph-2-1" x="217.391039" y="72.835936"/>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 207.667969 75.65625 L 229.339844 75.65625 L 229.339844 65.039062 L 207.667969 65.039062 Z M 207.667969 75.65625 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h93bcf5aece-glyph-2-0" x="209.658493" y="72.835936"/>
+<use xlink:href="#h93bcf5aece-glyph-2-1" x="217.391039" y="72.835936"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 169.541501 -47.78333 L 198.56125 -60.085733 " transform="matrix(0.998916, 0, 0, -0.998916, 3.302495, 3.182545)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 203.84375 64.136719 C 203.007812 63.566406 201.511719 62.5 200.761719 61.207031 C 201.253906 62.605469 200.941406 63.335938 199.597656 63.957031 C 201.046875 63.597656 202.851562 63.929688 203.84375 64.136719 Z M 203.84375 64.136719 "/>
+</svg>
+</span>
+</div>
+Giá trị cực đại của hàm số đã cho bằng:</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$1$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$2$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$-2$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$10$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hàm số $y=f(x)$ xác định và liên tục trên $\mathbb R$, có bảng biến thiên như sau:
+\begin{center}
+\begin{tikzpicture}
+\tkzTabInit[nocadre,lgt=1.1,espcl=2.0]{$x$/.6,$y&#x27;$/.6,$y$/1.5}{$-\infty$,$1$,$2$,$+\infty$}
+\tkzTabLine{,-,0,+,0,-,}
+\tkzTabVar{+/$+\infty$,-/$-2$,+/$10$,-/$-\infty$}
+\end{tikzpicture}
+\end{center}
+Giá trị cực đại của hàm số đã cho bằng:
+\choice{$1$}{$2$}{$-2$}{\True $10$}
+\loigiai{Hàm số đổi chiều từ đồng biến sang nghịch biến tại $x=2$, do đó giá trị cực đại là $f(2)=10$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Hàm số đổi chiều từ đồng biến sang nghịch biến tại $x=2$, do đó giá trị cực đại là $f(2)=10$.</div></section>
+<section class="cau" id="c3" data-n="3" data-loai="mc" data-da="A"><header><span class="so">Câu 3</span></header><div class="de">Hàm số $y=x^3+3x^2+3$ đạt cực đại tại:</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$x=-2$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$x=7$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$x=0$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$x=3$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Hàm số $y=x^3+3x^2+3$ đạt cực đại tại:
+\choice{\True $x=-2$}{$x=7$}{$x=0$}{$x=3$}
+\loigiai{Ta có $y&#x27;=3x^2+6x=3x(x+2)$. Đạo hàm đổi dấu từ dương sang âm khi qua $x=-2$, nên hàm số đạt cực đại tại $x=-2$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ta có $y'=3x^2+6x=3x(x+2)$. Đạo hàm đổi dấu từ dương sang âm khi qua $x=-2$, nên hàm số đạt cực đại tại $x=-2$.</div></section>
+<section class="cau" id="c4" data-n="4" data-loai="mc" data-da="D"><header><span class="so">Câu 4</span></header><div class="de">Đường tiệm cận ngang của đồ thị hàm số $y=\dfrac{x-2}{-x-1}$ có phương trình là:</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$y=2$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$x=-1$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$y=1$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$y=-1$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Đường tiệm cận ngang của đồ thị hàm số $y=\dfrac{x-2}{-x-1}$ có phương trình là:
+\choice{$y=2$}{$x=-1$}{$y=1$}{\True $y=-1$}
+\loigiai{Vì tử và mẫu cùng bậc nên tiệm cận ngang có phương trình $y$ bằng tỉ số hệ số của $x$, tức $y=\dfrac{1}{-1}=-1$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Vì tử và mẫu cùng bậc nên tiệm cận ngang có phương trình $y$ bằng tỉ số hệ số của $x$, tức $y=\dfrac{1}{-1}=-1$.</div></section>
+<section class="cau" id="c5" data-n="5" data-loai="mc" data-da="B"><header><span class="so">Câu 5</span></header><div class="de">Cho hàm số $y=f(x)$ xác định, liên tục trên $[-2;2]$ và có đồ thị như hình bên. Gọi $M,m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số trên $[-2;2]$. Giá trị của $M-m$ bằng:
+<div class="giua">
+<span class="hinh"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Hình vẽ" style="width:9.73em" viewBox="0 0 106.59 117.63">
+<defs>
+<g>
+<g id="he34e29a65b-glyph-0-0">
+<path d="M 3.3125 -3 C 3.375 -3.25 3.609375 -4.171875 4.296875 -4.171875 C 4.34375 -4.171875 4.578125 -4.171875 4.796875 -4.03125 C 4.515625 -3.984375 4.3125 -3.734375 4.3125 -3.5 C 4.3125 -3.34375 4.421875 -3.15625 4.6875 -3.15625 C 4.90625 -3.15625 5.234375 -3.328125 5.234375 -3.734375 C 5.234375 -4.25 4.640625 -4.390625 4.3125 -4.390625 C 3.734375 -4.390625 3.390625 -3.859375 3.265625 -3.625 C 3.015625 -4.28125 2.484375 -4.390625 2.1875 -4.390625 C 1.15625 -4.390625 0.59375 -3.109375 0.59375 -2.859375 C 0.59375 -2.765625 0.6875 -2.765625 0.71875 -2.765625 C 0.796875 -2.765625 0.828125 -2.78125 0.84375 -2.875 C 1.1875 -3.921875 1.828125 -4.171875 2.171875 -4.171875 C 2.359375 -4.171875 2.703125 -4.078125 2.703125 -3.5 C 2.703125 -3.1875 2.546875 -2.53125 2.171875 -1.140625 C 2.015625 -0.53125 1.671875 -0.109375 1.234375 -0.109375 C 1.171875 -0.109375 0.9375 -0.109375 0.734375 -0.234375 C 0.984375 -0.28125 1.203125 -0.5 1.203125 -0.78125 C 1.203125 -1.046875 0.984375 -1.125 0.828125 -1.125 C 0.53125 -1.125 0.28125 -0.859375 0.28125 -0.546875 C 0.28125 -0.09375 0.78125 0.109375 1.21875 0.109375 C 1.875 0.109375 2.234375 -0.578125 2.265625 -0.640625 C 2.375 -0.28125 2.734375 0.109375 3.328125 0.109375 C 4.359375 0.109375 4.921875 -1.171875 4.921875 -1.421875 C 4.921875 -1.515625 4.828125 -1.515625 4.796875 -1.515625 C 4.71875 -1.515625 4.6875 -1.484375 4.671875 -1.40625 C 4.34375 -0.34375 3.671875 -0.109375 3.359375 -0.109375 C 2.96875 -0.109375 2.8125 -0.421875 2.8125 -0.765625 C 2.8125 -0.984375 2.875 -1.203125 2.96875 -1.640625 Z M 3.3125 -3 "/>
+</g>
+<g id="he34e29a65b-glyph-0-1">
+<path d="M 4.828125 -3.78125 C 4.859375 -3.921875 4.859375 -3.9375 4.859375 -4.015625 C 4.859375 -4.1875 4.71875 -4.28125 4.578125 -4.28125 C 4.46875 -4.28125 4.3125 -4.21875 4.234375 -4.0625 C 4.203125 -4.015625 4.125 -3.703125 4.09375 -3.53125 C 4.015625 -3.28125 3.953125 -3 3.890625 -2.734375 L 3.4375 -0.953125 C 3.40625 -0.796875 2.96875 -0.109375 2.328125 -0.109375 C 1.8125 -0.109375 1.703125 -0.546875 1.703125 -0.90625 C 1.703125 -1.375 1.875 -1.984375 2.21875 -2.859375 C 2.375 -3.265625 2.40625 -3.375 2.40625 -3.578125 C 2.40625 -4.015625 2.09375 -4.390625 1.59375 -4.390625 C 0.65625 -4.390625 0.28125 -2.953125 0.28125 -2.859375 C 0.28125 -2.765625 0.390625 -2.765625 0.40625 -2.765625 C 0.5 -2.765625 0.515625 -2.78125 0.5625 -2.9375 C 0.828125 -3.875 1.234375 -4.171875 1.5625 -4.171875 C 1.640625 -4.171875 1.8125 -4.171875 1.8125 -3.84375 C 1.8125 -3.609375 1.71875 -3.34375 1.640625 -3.15625 C 1.25 -2.109375 1.078125 -1.53125 1.078125 -1.078125 C 1.078125 -0.1875 1.703125 0.109375 2.28125 0.109375 C 2.671875 0.109375 3 -0.0625 3.28125 -0.34375 C 3.15625 0.171875 3.03125 0.671875 2.640625 1.1875 C 2.375 1.53125 2 1.8125 1.546875 1.8125 C 1.40625 1.8125 0.96875 1.78125 0.796875 1.40625 C 0.953125 1.40625 1.078125 1.40625 1.21875 1.28125 C 1.3125 1.1875 1.421875 1.0625 1.421875 0.875 C 1.421875 0.5625 1.15625 0.53125 1.046875 0.53125 C 0.828125 0.53125 0.5 0.6875 0.5 1.171875 C 0.5 1.671875 0.9375 2.03125 1.546875 2.03125 C 2.5625 2.03125 3.59375 1.125 3.875 0.015625 Z M 4.828125 -3.78125 "/>
+</g>
+<g id="he34e29a65b-glyph-0-2">
+<path d="M 7.34375 -4.328125 C 7.34375 -5.921875 6.296875 -7 4.8125 -7 C 2.671875 -7 0.484375 -4.75 0.484375 -2.4375 C 0.484375 -0.78125 1.59375 0.21875 3.03125 0.21875 C 5.125 0.21875 7.34375 -1.953125 7.34375 -4.328125 Z M 3.078125 -0.046875 C 2.109375 -0.046875 1.40625 -0.84375 1.40625 -2.15625 C 1.40625 -2.59375 1.546875 -4.03125 2.3125 -5.203125 C 3 -6.234375 3.96875 -6.75 4.75 -6.75 C 5.5625 -6.75 6.453125 -6.1875 6.453125 -4.71875 C 6.453125 -4 6.1875 -2.453125 5.203125 -1.234375 C 4.734375 -0.625 3.921875 -0.046875 3.078125 -0.046875 Z M 3.078125 -0.046875 "/>
+</g>
+<g id="he34e29a65b-glyph-1-0">
+<path d="M 6.53125 -2.28125 C 6.703125 -2.28125 6.890625 -2.28125 6.890625 -2.484375 C 6.890625 -2.671875 6.703125 -2.671875 6.53125 -2.671875 L 1.171875 -2.671875 C 1 -2.671875 0.828125 -2.671875 0.828125 -2.484375 C 0.828125 -2.28125 1 -2.28125 1.171875 -2.28125 Z M 6.53125 -2.28125 "/>
+</g>
+<g id="he34e29a65b-glyph-2-0">
+<path d="M 1.265625 -0.765625 L 2.3125 -1.78125 C 3.859375 -3.15625 4.453125 -3.6875 4.453125 -4.6875 C 4.453125 -5.8125 3.5625 -6.609375 2.34375 -6.609375 C 1.234375 -6.609375 0.5 -5.6875 0.5 -4.8125 C 0.5 -4.25 0.984375 -4.25 1.015625 -4.25 C 1.1875 -4.25 1.53125 -4.375 1.53125 -4.78125 C 1.53125 -5.046875 1.359375 -5.296875 1.015625 -5.296875 C 0.9375 -5.296875 0.90625 -5.296875 0.890625 -5.28125 C 1.109375 -5.9375 1.640625 -6.296875 2.21875 -6.296875 C 3.125 -6.296875 3.546875 -5.5 3.546875 -4.6875 C 3.546875 -3.890625 3.0625 -3.109375 2.515625 -2.484375 L 0.609375 -0.359375 C 0.5 -0.265625 0.5 -0.234375 0.5 0 L 4.171875 0 L 4.453125 -1.71875 L 4.203125 -1.71875 C 4.15625 -1.421875 4.09375 -0.984375 3.984375 -0.84375 C 3.921875 -0.765625 3.265625 -0.765625 3.046875 -0.765625 Z M 1.265625 -0.765625 "/>
+</g>
+<g id="he34e29a65b-glyph-2-1">
+<path d="M 2.875 -3.5 C 3.6875 -3.765625 4.265625 -4.453125 4.265625 -5.234375 C 4.265625 -6.046875 3.390625 -6.609375 2.4375 -6.609375 C 1.4375 -6.609375 0.6875 -6.015625 0.6875 -5.265625 C 0.6875 -4.9375 0.90625 -4.75 1.1875 -4.75 C 1.5 -4.75 1.703125 -4.953125 1.703125 -5.25 C 1.703125 -5.75 1.234375 -5.75 1.078125 -5.75 C 1.390625 -6.234375 2.046875 -6.359375 2.40625 -6.359375 C 2.8125 -6.359375 3.359375 -6.140625 3.359375 -5.25 C 3.359375 -5.125 3.328125 -4.546875 3.078125 -4.125 C 2.78125 -3.640625 2.4375 -3.609375 2.1875 -3.609375 C 2.109375 -3.59375 1.875 -3.578125 1.8125 -3.578125 C 1.71875 -3.5625 1.65625 -3.546875 1.65625 -3.453125 C 1.65625 -3.34375 1.71875 -3.34375 1.890625 -3.34375 L 2.328125 -3.34375 C 3.140625 -3.34375 3.515625 -2.671875 3.515625 -1.703125 C 3.515625 -0.34375 2.828125 -0.0625 2.390625 -0.0625 C 1.96875 -0.0625 1.21875 -0.234375 0.875 -0.8125 C 1.21875 -0.765625 1.53125 -0.984375 1.53125 -1.359375 C 1.53125 -1.71875 1.265625 -1.921875 0.96875 -1.921875 C 0.734375 -1.921875 0.421875 -1.78125 0.421875 -1.34375 C 0.421875 -0.4375 1.34375 0.21875 2.421875 0.21875 C 3.625 0.21875 4.53125 -0.6875 4.53125 -1.703125 C 4.53125 -2.515625 3.90625 -3.28125 2.875 -3.5 Z M 2.875 -3.5 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -46.061514 -0.00110253 L 45.912002 -0.00110253 " transform="matrix(0.996168, 0, 0, -0.996168, 49.334235, 68.159058)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 97.054688 68.160156 L 93.878906 66.570312 L 95.070312 68.160156 L 93.878906 69.746094 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#he34e29a65b-glyph-0-0" x="94.220579" y="75.938136"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00170891 -46.064325 L 0.00170891 56.967187 " transform="matrix(0.996168, 0, 0, -0.996168, 49.334235, 68.159058)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 49.335938 9.425781 L 47.746094 12.601562 L 49.335938 11.410156 L 50.921875 12.601562 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#he34e29a65b-glyph-0-1" x="40.605809" y="10.595477"/>
+</g>
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 100%)" stroke-opacity="1" stroke-miterlimit="10" d="M -36.850438 55.273196 C -36.850438 55.273196 -36.313223 48.265877 -36.105395 45.713127 C -35.901489 43.156455 -35.568181 39.219494 -35.360353 36.854965 C -35.156447 34.490436 -34.823138 30.851493 -34.619232 28.667342 C -34.411404 26.487113 -34.082017 23.130501 -33.87419 21.122808 C -33.666362 19.115115 -33.336975 16.032993 -33.129147 14.186072 C -32.92132 12.343073 -32.591933 9.519754 -32.384105 7.833606 C -32.180199 6.147457 -31.84689 3.567258 -31.642984 2.030118 C -31.435156 0.492978 -31.101848 -1.848023 -30.897942 -3.243997 C -30.690114 -4.639971 -30.360727 -6.765303 -30.152899 -8.027953 C -29.945072 -9.286683 -29.615685 -11.204186 -29.407857 -12.337435 C -29.203951 -13.470684 -28.870642 -15.188202 -28.662815 -16.203813 C -28.458908 -17.219423 -28.1256 -18.752642 -27.921694 -19.654535 C -27.713866 -20.556428 -27.380558 -21.91319 -27.176651 -22.709209 C -26.968824 -23.505228 -26.639436 -24.697295 -26.431609 -25.395282 C -26.223781 -26.093269 -25.894394 -27.132407 -25.686567 -27.736284 C -25.48266 -28.34016 -25.149352 -29.234211 -24.941524 -29.755741 C -24.737618 -30.273349 -24.404309 -31.034076 -24.200403 -31.473259 C -23.992576 -31.908521 -23.663188 -32.547689 -23.455361 -32.908446 C -23.247533 -33.273125 -22.918146 -33.794654 -22.710318 -34.08875 C -22.502491 -34.386767 -22.173104 -34.802422 -21.965276 -35.033777 C -21.76137 -35.265133 -21.428061 -35.586677 -21.224155 -35.759213 C -21.016327 -35.931749 -20.683019 -36.163105 -20.479113 -36.284664 C -20.271285 -36.406224 -19.941898 -36.555232 -19.73407 -36.629736 C -19.526243 -36.700319 -19.196856 -36.778745 -18.989028 -36.810115 C -18.785122 -36.841485 -18.451813 -36.853249 -18.243986 -36.845407 C -18.040079 -36.837564 -17.706771 -36.79443 -17.502865 -36.751296 C -17.295037 -36.712083 -16.96565 -36.617973 -16.757822 -36.543468 C -16.549995 -36.472885 -16.220608 -36.335641 -16.01278 -36.237609 C -15.804952 -36.139577 -15.475565 -35.96312 -15.267738 -35.845481 C -15.063831 -35.727843 -14.730523 -35.520016 -14.522695 -35.382771 C -14.318789 -35.245526 -13.985481 -35.014171 -13.781574 -34.861241 C -13.573747 -34.712233 -13.24436 -34.45735 -13.036532 -34.296578 C -12.828704 -34.135805 -12.499317 -33.869159 -12.29149 -33.696622 C -12.083662 -33.528008 -11.754275 -33.249597 -11.546447 -33.077061 C -11.342541 -32.900604 -11.009233 -32.618272 -10.805326 -32.441814 C -10.597499 -32.265357 -10.26419 -31.983025 -10.060284 -31.806568 C -9.852456 -31.63011 -9.523069 -31.3517 -9.315242 -31.179164 C -9.107414 -31.006627 -8.778027 -30.732138 -8.570199 -30.563523 C -8.366293 -30.39883 -8.032984 -30.136104 -7.825157 -29.975332 C -7.621251 -29.81456 -7.287942 -29.567519 -7.084036 -29.41459 C -6.876208 -29.265581 -6.546821 -29.034226 -6.338993 -28.89306 C -6.131166 -28.755815 -5.801779 -28.540145 -5.593951 -28.414664 C -5.386124 -28.289184 -5.056736 -28.097041 -4.848909 -27.983324 C -4.645002 -27.869607 -4.311694 -27.700992 -4.107788 -27.606882 C -3.89996 -27.50885 -3.566652 -27.363763 -3.362745 -27.285337 C -3.154918 -27.20299 -2.825531 -27.085352 -2.617703 -27.022612 C -2.409875 -26.959871 -2.080488 -26.869682 -1.872661 -26.826548 C -1.664833 -26.779493 -1.335446 -26.720673 -1.127618 -26.689303 C -0.923712 -26.661854 -0.590404 -26.634405 -0.386497 -26.622642 C -0.17867 -26.614799 0.154639 -26.610878 0.358545 -26.622642 C 0.566373 -26.630484 0.89576 -26.661854 1.103587 -26.689303 C 1.311415 -26.716752 1.640802 -26.775571 1.84863 -26.818705 C 2.052536 -26.865761 2.385844 -26.952029 2.593672 -27.014769 C 2.797578 -27.077509 3.130887 -27.195148 3.334793 -27.273573 C 3.542621 -27.35592 3.872008 -27.497086 4.079835 -27.595118 C 4.287663 -27.689228 4.61705 -27.857843 4.824878 -27.97156 C 5.032705 -28.081356 5.362092 -28.273499 5.56992 -28.398979 C 5.773826 -28.52446 6.107135 -28.736209 6.311041 -28.877375 C 6.518869 -29.01462 6.852177 -29.245975 7.056083 -29.394983 C 7.263911 -29.547913 7.593298 -29.794953 7.801126 -29.955726 C 8.008953 -30.116498 8.338341 -30.379223 8.546168 -30.543917 C 8.750074 -30.712532 9.083383 -30.9831 9.29121 -31.155636 C 9.495117 -31.328172 9.828425 -31.610504 10.032332 -31.786961 C 10.240159 -31.959497 10.573468 -32.245751 10.777374 -32.422208 C 10.985201 -32.598665 11.314589 -32.880997 11.522416 -33.053533 C 11.730244 -33.229991 12.059631 -33.508401 12.267459 -33.677016 C 12.471365 -33.845631 12.804673 -34.116199 13.012501 -34.276971 C 13.216407 -34.437744 13.549716 -34.692626 13.753622 -34.845556 C 13.96145 -34.994565 14.290837 -35.229841 14.498664 -35.367086 C 14.706492 -35.50433 15.035879 -35.712158 15.243707 -35.829796 C 15.451534 -35.951356 15.780921 -36.127813 15.988749 -36.225845 C 16.192655 -36.323877 16.525964 -36.461122 16.72987 -36.535626 C 16.937698 -36.606209 17.271006 -36.704241 17.474912 -36.747375 C 17.68274 -36.790509 18.012127 -36.837564 18.219955 -36.845407 C 18.427782 -36.853249 18.757169 -36.845407 18.964997 -36.814036 C 19.168903 -36.786588 19.502212 -36.708162 19.710039 -36.637579 C 19.913946 -36.566996 20.247254 -36.417988 20.45116 -36.300349 C 20.658988 -36.17879 20.988375 -35.951356 21.196203 -35.77882 C 21.40403 -35.610205 21.733417 -35.292582 21.941245 -35.061226 C 22.149073 -34.833792 22.47846 -34.418137 22.686287 -34.127963 C 22.890194 -33.833867 23.223502 -33.316259 23.43133 -32.955501 C 23.635236 -32.594744 23.968544 -31.959497 24.172451 -31.524236 C 24.380278 -31.088974 24.709666 -30.332168 24.917493 -29.818481 C 25.125321 -29.300873 25.454708 -28.410743 25.662535 -27.810788 C 25.870363 -27.210833 26.19975 -26.175616 26.407578 -25.48155 C 26.611484 -24.787485 26.944793 -23.599338 27.148699 -22.807241 C 27.356526 -22.015143 27.689835 -20.662303 27.893741 -19.764331 C 28.101569 -18.866359 28.430956 -17.340983 28.638784 -16.329293 C 28.846611 -15.317604 29.175998 -13.607928 29.383826 -12.478601 C 29.587732 -11.349274 29.921041 -9.439613 30.128868 -8.180883 C 30.332774 -6.926075 30.666083 -4.808586 30.869989 -3.416533 C 31.077817 -2.028402 31.407204 0.308678 31.615032 1.841897 C 31.822859 3.375116 32.152246 5.943551 32.360074 7.625778 C 32.567902 9.308005 32.897289 12.11956 33.105116 13.958638 C 33.309023 15.797716 33.642331 18.871996 33.846237 20.875768 C 34.054065 22.87954 34.387373 26.220466 34.59128 28.396774 C 34.799107 30.573082 35.128494 34.204183 35.336322 36.56087 C 35.54415 38.921478 35.873537 42.846674 36.081364 45.395503 C 36.285271 47.944332 36.826407 54.932045 36.826407 54.932045 " transform="matrix(0.996168, 0, 0, -0.996168, 49.334235, 68.159058)"/>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.98883 2.98883" stroke-miterlimit="10" d="M -36.850438 -0.00110253 L -36.850438 55.277117 L 0.00170891 55.277117 " transform="matrix(0.996168, 0, 0, -0.996168, 49.334235, 68.159058)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#he34e29a65b-glyph-1-0" x="6.283829" y="78.06097"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#he34e29a65b-glyph-2-0" x="14.003137" y="78.06097"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#he34e29a65b-glyph-2-1" x="52.840747" y="16.292563"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.98883 2.98883" stroke-miterlimit="10" d="M 36.849934 -0.00110253 L 36.849934 55.277117 " transform="matrix(0.996168, 0, 0, -0.996168, 49.334235, 68.159058)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#he34e29a65b-glyph-2-0" x="83.562575" y="78.06097"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#he34e29a65b-glyph-0-2" x="37.981902" y="78.447483"/>
+</g>
+</svg>
+</span>
+</div></div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$1$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$5$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$2$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$4$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hàm số $y=f(x)$ xác định, liên tục trên $[-2;2]$ và có đồ thị như hình bên. Gọi $M,m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số trên $[-2;2]$. Giá trị của $M-m$ bằng:
+\begin{center}
+\begin{tikzpicture}[&gt;=stealth,scale=.65]
+\draw[-&gt;](-2.5,0)--(2.6,0) node[below]{$x$};
+\draw[-&gt;](0,-2.5)--(0,3.2) node[left]{$y$};
+\draw[thick,blue,smooth,samples=100,domain=-2:2] plot(\x,{(5/9)*(\x)^4-(10/9)*(\x)^2-13/9});
+\draw[dashed](-2,0) node[below]{$-2$}--(-2,3)--(0,3) node[right]{$3$};
+\draw[dashed](2,0) node[below]{$2$}--(2,3);
+\node[below left] at (0,0){$O$};
+\end{tikzpicture}
+\end{center}
+\choice{$1$}{\True $5$}{$2$}{$4$}
+\loigiai{Từ đồ thị, giá trị lớn nhất là $M=3$ và giá trị nhỏ nhất là $m=-2$. Do đó $M-m=3-(-2)=5$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Từ đồ thị, giá trị lớn nhất là $M=3$ và giá trị nhỏ nhất là $m=-2$. Do đó $M-m=3-(-2)=5$.</div></section>
+<section class="cau" id="c6" data-n="6" data-loai="mc" data-da="C"><header><span class="so">Câu 6</span></header><div class="de">Trong không gian $Oxyz$, cho hai vectơ $\vec a=(3;2;1)$ và $\vec b=(2;3;-1)$. Tọa độ của vectơ $\vec u=2\vec a-\vec b$ là:</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$(-4;-1;3)$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$(4;-1;3)$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$(4;1;3)$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$(4;1;-3)$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Trong không gian $Oxyz$, cho hai vectơ $\vec a=(3;2;1)$ và $\vec b=(2;3;-1)$. Tọa độ của vectơ $\vec u=2\vec a-\vec b$ là:
+\choice{$(-4;-1;3)$}{$(4;-1;3)$}{\True $(4;1;3)$}{$(4;1;-3)$}
+\loigiai{$2\vec a-\vec b=(6;4;2)-(2;3;-1)=(4;1;3)$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $2\vec a-\vec b=(6;4;2)-(2;3;-1)=(4;1;3)$.</div></section>
+<section class="cau" id="c7" data-n="7" data-loai="mc" data-da="B"><header><span class="so">Câu 7</span></header><div class="de">Đồ thị của hàm số nào dưới đây có dạng như đường cong trong hình sau?
+<div class="giua">
+<span class="hinh"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Hình vẽ" style="width:10.73em" viewBox="0 0 117.51 117.78">
+<defs>
+<g>
+<g id="h198fb6ae78-glyph-0-0">
+<path d="M 3.3125 -3 C 3.375 -3.25 3.609375 -4.171875 4.296875 -4.171875 C 4.34375 -4.171875 4.578125 -4.171875 4.796875 -4.03125 C 4.515625 -3.984375 4.3125 -3.734375 4.3125 -3.5 C 4.3125 -3.34375 4.421875 -3.15625 4.6875 -3.15625 C 4.90625 -3.15625 5.234375 -3.328125 5.234375 -3.734375 C 5.234375 -4.25 4.640625 -4.390625 4.3125 -4.390625 C 3.734375 -4.390625 3.390625 -3.859375 3.265625 -3.625 C 3.015625 -4.28125 2.484375 -4.390625 2.1875 -4.390625 C 1.15625 -4.390625 0.59375 -3.109375 0.59375 -2.859375 C 0.59375 -2.765625 0.6875 -2.765625 0.71875 -2.765625 C 0.796875 -2.765625 0.828125 -2.78125 0.84375 -2.875 C 1.1875 -3.921875 1.828125 -4.171875 2.171875 -4.171875 C 2.359375 -4.171875 2.703125 -4.078125 2.703125 -3.5 C 2.703125 -3.1875 2.546875 -2.53125 2.171875 -1.140625 C 2.015625 -0.53125 1.671875 -0.109375 1.234375 -0.109375 C 1.171875 -0.109375 0.9375 -0.109375 0.734375 -0.234375 C 0.984375 -0.28125 1.203125 -0.5 1.203125 -0.78125 C 1.203125 -1.046875 0.984375 -1.125 0.828125 -1.125 C 0.53125 -1.125 0.28125 -0.859375 0.28125 -0.546875 C 0.28125 -0.09375 0.78125 0.109375 1.21875 0.109375 C 1.875 0.109375 2.234375 -0.578125 2.265625 -0.640625 C 2.375 -0.28125 2.734375 0.109375 3.328125 0.109375 C 4.359375 0.109375 4.921875 -1.171875 4.921875 -1.421875 C 4.921875 -1.515625 4.828125 -1.515625 4.796875 -1.515625 C 4.71875 -1.515625 4.6875 -1.484375 4.671875 -1.40625 C 4.34375 -0.34375 3.671875 -0.109375 3.359375 -0.109375 C 2.96875 -0.109375 2.8125 -0.421875 2.8125 -0.765625 C 2.8125 -0.984375 2.875 -1.203125 2.96875 -1.640625 Z M 3.3125 -3 "/>
+</g>
+<g id="h198fb6ae78-glyph-0-1">
+<path d="M 4.828125 -3.78125 C 4.859375 -3.921875 4.859375 -3.9375 4.859375 -4.015625 C 4.859375 -4.1875 4.71875 -4.28125 4.578125 -4.28125 C 4.46875 -4.28125 4.3125 -4.21875 4.234375 -4.0625 C 4.203125 -4.015625 4.125 -3.703125 4.09375 -3.53125 C 4.015625 -3.28125 3.953125 -3 3.890625 -2.734375 L 3.4375 -0.953125 C 3.40625 -0.796875 2.96875 -0.109375 2.328125 -0.109375 C 1.8125 -0.109375 1.703125 -0.546875 1.703125 -0.90625 C 1.703125 -1.375 1.875 -1.984375 2.21875 -2.859375 C 2.375 -3.265625 2.40625 -3.375 2.40625 -3.578125 C 2.40625 -4.015625 2.09375 -4.390625 1.59375 -4.390625 C 0.65625 -4.390625 0.28125 -2.953125 0.28125 -2.859375 C 0.28125 -2.765625 0.390625 -2.765625 0.40625 -2.765625 C 0.5 -2.765625 0.515625 -2.78125 0.5625 -2.9375 C 0.828125 -3.875 1.234375 -4.171875 1.5625 -4.171875 C 1.640625 -4.171875 1.8125 -4.171875 1.8125 -3.84375 C 1.8125 -3.609375 1.71875 -3.34375 1.640625 -3.15625 C 1.25 -2.109375 1.078125 -1.53125 1.078125 -1.078125 C 1.078125 -0.1875 1.703125 0.109375 2.28125 0.109375 C 2.671875 0.109375 3 -0.0625 3.28125 -0.34375 C 3.15625 0.171875 3.03125 0.671875 2.640625 1.1875 C 2.375 1.53125 2 1.8125 1.546875 1.8125 C 1.40625 1.8125 0.96875 1.78125 0.796875 1.40625 C 0.953125 1.40625 1.078125 1.40625 1.21875 1.28125 C 1.3125 1.1875 1.421875 1.0625 1.421875 0.875 C 1.421875 0.5625 1.15625 0.53125 1.046875 0.53125 C 0.828125 0.53125 0.5 0.6875 0.5 1.171875 C 0.5 1.671875 0.9375 2.03125 1.546875 2.03125 C 2.5625 2.03125 3.59375 1.125 3.875 0.015625 Z M 4.828125 -3.78125 "/>
+</g>
+<g id="h198fb6ae78-glyph-0-2">
+<path d="M 7.34375 -4.328125 C 7.34375 -5.921875 6.296875 -7 4.8125 -7 C 2.671875 -7 0.484375 -4.75 0.484375 -2.4375 C 0.484375 -0.78125 1.59375 0.21875 3.03125 0.21875 C 5.125 0.21875 7.34375 -1.953125 7.34375 -4.328125 Z M 3.078125 -0.046875 C 2.109375 -0.046875 1.40625 -0.84375 1.40625 -2.15625 C 1.40625 -2.59375 1.546875 -4.03125 2.3125 -5.203125 C 3 -6.234375 3.96875 -6.75 4.75 -6.75 C 5.5625 -6.75 6.453125 -6.1875 6.453125 -4.71875 C 6.453125 -4 6.1875 -2.453125 5.203125 -1.234375 C 4.734375 -0.625 3.921875 -0.046875 3.078125 -0.046875 Z M 3.078125 -0.046875 "/>
+</g>
+</g>
+<clipPath id="h198fb6ae78-clip-0">
+<path clip-rule="nonzero" d="M 2 2 L 107 2 L 107 117.425781 L 2 117.425781 Z M 2 2 "/>
+</clipPath>
+</defs>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -51.592899 -0.000616884 L 51.581632 -0.000616884 " transform="matrix(0.995847, 0, 0, -0.995847, 54.550532, 62.874386)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 107.902344 62.875 L 104.726562 61.285156 L 105.917969 62.875 L 104.726562 64.460938 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h198fb6ae78-glyph-0-0" x="105.067882" y="70.650958"/>
+</g>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000250255 -51.589843 L 0.000250255 51.580764 " transform="matrix(0.995847, 0, 0, -0.995847, 54.550532, 62.874386)"/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 54.550781 9.523438 L 52.964844 12.695312 L 54.550781 11.507812 L 56.136719 12.695312 "/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h198fb6ae78-glyph-0-1" x="45.824917" y="10.692975"/>
+</g>
+<g clip-path="url(#h198fb6ae78-clip-0)">
+<path fill="none" stroke-width="0.79701" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 100%)" stroke-opacity="1" stroke-miterlimit="10" d="M -40.676474 -48.914672 C -40.676474 -48.914672 -40.084171 -43.305442 -39.856664 -41.226497 C -39.629156 -39.151474 -39.260438 -35.915379 -39.03293 -33.950188 C -38.805423 -31.988918 -38.440627 -28.929338 -38.21312 -27.0779 C -37.985613 -25.222539 -37.616894 -22.339474 -37.389387 -20.593944 C -37.16188 -18.848414 -36.797083 -16.13794 -36.569576 -14.498319 C -36.342069 -12.858698 -35.97335 -10.312971 -35.745843 -8.775336 C -35.518336 -7.2377 -35.15354 -4.85672 -34.926033 -3.42107 C -34.698525 -1.985421 -34.329807 0.234735 -34.1023 1.572321 C -33.874792 2.909907 -33.509996 4.973162 -33.282489 6.212684 C -33.054982 7.456129 -32.690186 9.366405 -32.458756 10.515709 C -32.231249 11.66109 -31.866453 13.426232 -31.638945 14.481395 C -31.411438 15.536558 -31.046642 17.156567 -30.815212 18.121511 C -30.587705 19.086455 -30.222909 20.565253 -29.995402 21.443901 C -29.767894 22.326472 -29.403098 23.664058 -29.171669 24.460333 C -28.944161 25.252686 -28.579365 26.460828 -28.351858 27.17473 C -28.124351 27.888632 -27.759555 28.963407 -27.528125 29.598859 C -27.300618 30.230387 -26.935822 31.183564 -26.708314 31.736642 C -26.480807 32.293643 -26.116011 33.121298 -25.884581 33.603771 C -25.657074 34.08232 -25.292278 34.7923 -25.064771 35.200244 C -24.837264 35.608188 -24.472467 36.204414 -24.241038 36.541752 C -24.01353 36.87909 -23.648734 37.365485 -23.421227 37.632218 C -23.19372 37.902873 -22.828924 38.279436 -22.597494 38.483408 C -22.369987 38.68738 -22.005191 38.961958 -21.777684 39.099247 C -21.550176 39.240458 -21.18538 39.416973 -20.957873 39.495423 C -20.726443 39.573874 -20.361647 39.652325 -20.13414 39.671938 C -19.906633 39.69155 -19.541837 39.679783 -19.314329 39.64448 C -19.0829 39.609177 -18.718104 39.503268 -18.490596 39.416973 C -18.263089 39.326754 -17.898293 39.138472 -17.670786 38.997261 C -17.439356 38.85605 -17.07456 38.589317 -16.847053 38.397113 C -16.619545 38.204908 -16.254749 37.859725 -16.027242 37.624372 C -15.795812 37.385098 -15.431016 36.969309 -15.203509 36.686886 C -14.976002 36.404463 -14.611206 35.914146 -14.383698 35.592498 C -14.152269 35.266927 -13.787473 34.713849 -13.559965 34.349053 C -13.332458 33.984257 -12.967662 33.368418 -12.740155 32.964397 C -12.508725 32.564298 -12.143929 31.889621 -11.916422 31.454219 C -11.688914 31.014895 -11.324118 30.285303 -11.096611 29.818521 C -10.869104 29.347816 -10.500385 28.567231 -10.272878 28.065146 C -10.045371 27.566984 -9.680575 26.739328 -9.453068 26.209785 C -9.22556 25.684165 -8.856842 24.813362 -8.629334 24.256361 C -8.401827 23.703283 -8.037031 22.793254 -7.809524 22.216641 C -7.582017 21.636106 -7.213298 20.690774 -6.985791 20.094548 C -6.758284 19.494399 -6.393488 18.517687 -6.16598 17.897926 C -5.938473 17.282088 -5.569754 16.277918 -5.342247 15.642467 C -5.11474 15.007015 -4.749944 13.97931 -4.522437 13.328169 C -4.294929 12.68095 -3.926211 11.62971 -3.698704 10.970723 C -3.471196 10.311737 -3.1064 9.240884 -2.878893 8.574052 C -2.651386 7.903298 -2.282667 6.8246 -2.05516 6.146001 C -1.827653 5.471324 -1.462857 4.380859 -1.235349 3.698337 C -1.007842 3.015815 -0.639124 1.921427 -0.411616 1.238905 C -0.184109 0.556384 0.180687 -0.541927 0.408194 -1.228371 C 0.635701 -1.910893 1.00442 -3.005281 1.231927 -3.687803 C 1.459435 -4.370325 1.824231 -5.46079 2.051738 -6.135467 C 2.279245 -6.810144 2.647964 -7.892764 2.875471 -8.563518 C 3.102978 -9.23035 3.467774 -10.301203 3.695282 -10.960189 C 3.922789 -11.619176 4.291507 -12.670416 4.519015 -13.317635 C 4.746522 -13.968777 5.111318 -14.996482 5.338825 -15.631933 C 5.566332 -16.267384 5.935051 -17.271554 6.162558 -17.891315 C 6.390065 -18.507154 6.754862 -19.483866 6.982369 -20.084014 C 7.209876 -20.684162 7.574672 -21.629494 7.806102 -22.206107 C 8.033609 -22.782721 8.398405 -23.692749 8.625912 -24.24975 C 8.85342 -24.802828 9.218216 -25.673631 9.449646 -26.203174 C 9.677153 -26.732717 10.041949 -27.55645 10.269456 -28.058535 C 10.496963 -28.56062 10.861759 -29.341205 11.093189 -29.807987 C 11.320696 -30.278692 11.685492 -31.008284 11.913 -31.447608 C 12.140507 -31.88301 12.505303 -32.557686 12.736733 -32.961708 C 12.96424 -33.361807 13.329036 -33.977645 13.556543 -34.342442 C 13.784051 -34.707238 14.148847 -35.260316 14.380276 -35.585886 C 14.607784 -35.911457 14.97258 -36.397852 15.200087 -36.680274 C 15.427594 -36.962697 15.79239 -37.382409 16.02382 -37.621684 C 16.251327 -37.857036 16.616123 -38.202219 16.843631 -38.394424 C 17.071138 -38.586628 17.435934 -38.853361 17.663441 -38.994572 C 17.894871 -39.135784 18.259667 -39.324065 18.487174 -39.414284 C 18.714681 -39.504502 19.079478 -39.606488 19.306985 -39.641791 C 19.538415 -39.677094 19.903211 -39.692784 20.130718 -39.673171 C 20.358225 -39.653559 20.723021 -39.575108 20.950528 -39.496657 C 21.181958 -39.418206 21.546754 -39.241692 21.774262 -39.104403 C 22.001769 -38.963192 22.366565 -38.688614 22.594072 -38.488565 C 22.825502 -38.284593 23.190298 -37.908029 23.417805 -37.637374 C 23.645312 -37.366719 24.010108 -36.884246 24.237616 -36.546908 C 24.469045 -36.20957 24.833842 -35.617267 25.061349 -35.209323 C 25.288856 -34.801379 25.653652 -34.091399 25.881159 -33.608927 C 26.112589 -33.130377 26.477385 -32.302721 26.704892 -31.745721 C 26.9324 -31.192643 27.297196 -30.239466 27.524703 -29.607938 C 27.756133 -28.976409 28.120929 -27.897711 28.348436 -27.187731 C 28.575943 -26.473829 28.940739 -25.265687 29.168247 -24.473335 C 29.395754 -23.677059 29.764472 -22.339474 29.99198 -21.460825 C 30.219487 -20.578254 30.584283 -19.103379 30.81179 -18.138435 C 31.039297 -17.169568 31.408016 -15.553482 31.635523 -14.498319 C 31.863031 -13.443156 32.227827 -11.678014 32.455334 -10.532633 C 32.682841 -9.387252 33.05156 -7.473053 33.279067 -6.233531 C 33.506574 -4.994008 33.87137 -2.930753 34.098877 -1.593168 C 34.326385 -0.255582 34.695103 1.964575 34.922611 3.400224 C 35.150118 4.835873 35.514914 7.216854 35.742421 8.750567 C 35.969928 10.288202 36.338647 12.830007 36.566154 14.469628 C 36.793661 16.109249 37.158458 18.819723 37.385965 20.565253 C 37.613472 22.310782 37.982191 25.193848 38.209698 27.045286 C 38.437205 28.900647 38.802001 31.956304 39.029508 33.921496 C 39.257016 35.882765 39.625734 39.11886 39.853241 41.193883 C 40.080749 43.268905 40.673052 48.878135 40.673052 48.878135 " transform="matrix(0.995847, 0, 0, -0.995847, 54.550532, 62.874386)"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h198fb6ae78-glyph-0-2" x="43.201854" y="73.159498"/>
+</g>
+</svg>
+</span>
+</div></div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$y=x^3-3x^2+1$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$y=x^3-3x$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$y=-x^3+3x$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$y=2x^3-3x^2$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Đồ thị của hàm số nào dưới đây có dạng như đường cong trong hình sau?
+\begin{center}
+\begin{tikzpicture}[&gt;=stealth,scale=.7]
+\draw[-&gt;](-2.6,0)--(2.7,0) node[below]{$x$};
+\draw[-&gt;](0,-2.6)--(0,2.7) node[left]{$y$};
+\draw[thick,blue,smooth,samples=100,domain=-2.05:2.05] plot(\x,{(\x)^3-3*\x});
+\node[below left] at (0,0){$O$};
+\end{tikzpicture}
+\end{center}
+\choice{$y=x^3-3x^2+1$}{\True $y=x^3-3x$}{$y=-x^3+3x$}{$y=2x^3-3x^2$}
+\loigiai{Đường cong có hệ số bậc ba dương, cực đại ở bên trái trục tung và cực tiểu ở bên phải. Hàm $y=x^3-3x$ có các đặc điểm đó.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Đường cong có hệ số bậc ba dương, cực đại ở bên trái trục tung và cực tiểu ở bên phải. Hàm $y=x^3-3x$ có các đặc điểm đó.</div></section>
+<section class="cau" id="c8" data-n="8" data-loai="mc" data-da="D"><header><span class="so">Câu 8</span></header><div class="de">Cho hình hộp $ABCD.A'B'C'D'$ (minh họa như hình bên). Mệnh đề nào sau đây đúng?
+<div class="giua">
+<span class="hinh"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Hình vẽ" style="width:13.51em" viewBox="0 0 147.89 90.65">
+<defs>
+<g>
+<g id="h7c74c3646b-glyph-0-0">
+<path d="M 1.78125 -1.140625 C 1.375 -0.46875 0.984375 -0.34375 0.5625 -0.3125 C 0.4375 -0.296875 0.34375 -0.296875 0.34375 -0.109375 C 0.34375 -0.046875 0.390625 0 0.46875 0 C 0.75 0 1.046875 -0.03125 1.328125 -0.03125 C 1.65625 -0.03125 2 0 2.328125 0 C 2.375 0 2.515625 0 2.515625 -0.1875 C 2.515625 -0.296875 2.421875 -0.3125 2.34375 -0.3125 C 2.125 -0.328125 1.890625 -0.40625 1.890625 -0.65625 C 1.890625 -0.78125 1.9375 -0.890625 2.03125 -1.015625 L 2.78125 -2.296875 L 5.265625 -2.296875 C 5.28125 -2.078125 5.421875 -0.734375 5.421875 -0.640625 C 5.421875 -0.34375 4.90625 -0.3125 4.71875 -0.3125 C 4.578125 -0.3125 4.46875 -0.3125 4.46875 -0.109375 C 4.46875 0 4.59375 0 4.609375 0 C 5.015625 0 5.453125 -0.03125 5.859375 -0.03125 C 6.109375 -0.03125 6.734375 0 6.96875 0 C 7.03125 0 7.15625 0 7.15625 -0.203125 C 7.15625 -0.3125 7.046875 -0.3125 6.921875 -0.3125 C 6.3125 -0.3125 6.3125 -0.375 6.28125 -0.671875 L 5.671875 -6.859375 C 5.65625 -7.0625 5.65625 -7.109375 5.484375 -7.109375 C 5.328125 -7.109375 5.28125 -7.03125 5.234375 -6.9375 Z M 2.96875 -2.59375 L 4.921875 -5.875 L 5.234375 -2.59375 Z M 2.96875 -2.59375 "/>
+</g>
+<g id="h7c74c3646b-glyph-0-1">
+<path d="M 1.59375 -0.78125 C 1.484375 -0.390625 1.46875 -0.3125 0.6875 -0.3125 C 0.515625 -0.3125 0.421875 -0.3125 0.421875 -0.109375 C 0.421875 0 0.5 0 0.6875 0 L 4.234375 0 C 5.796875 0 6.96875 -1.171875 6.96875 -2.140625 C 6.96875 -2.859375 6.390625 -3.4375 5.421875 -3.546875 C 6.453125 -3.734375 7.5 -4.46875 7.5 -5.40625 C 7.5 -6.140625 6.84375 -6.78125 5.65625 -6.78125 L 2.328125 -6.78125 C 2.140625 -6.78125 2.03125 -6.78125 2.03125 -6.578125 C 2.03125 -6.46875 2.125 -6.46875 2.3125 -6.46875 C 2.328125 -6.46875 2.515625 -6.46875 2.6875 -6.453125 C 2.875 -6.421875 2.953125 -6.421875 2.953125 -6.296875 C 2.953125 -6.25 2.953125 -6.21875 2.921875 -6.109375 Z M 3.078125 -3.625 L 3.703125 -6.09375 C 3.796875 -6.4375 3.8125 -6.46875 4.234375 -6.46875 L 5.515625 -6.46875 C 6.390625 -6.46875 6.59375 -5.890625 6.59375 -5.453125 C 6.59375 -4.578125 5.75 -3.625 4.53125 -3.625 Z M 2.640625 -0.3125 C 2.5 -0.3125 2.484375 -0.3125 2.421875 -0.3125 C 2.328125 -0.328125 2.296875 -0.34375 2.296875 -0.421875 C 2.296875 -0.453125 2.296875 -0.46875 2.34375 -0.640625 L 3.03125 -3.40625 L 4.90625 -3.40625 C 5.859375 -3.40625 6.046875 -2.671875 6.046875 -2.25 C 6.046875 -1.265625 5.15625 -0.3125 3.984375 -0.3125 Z M 2.640625 -0.3125 "/>
+</g>
+<g id="h7c74c3646b-glyph-0-2">
+<path d="M 7.546875 -6.890625 C 7.546875 -6.921875 7.515625 -7 7.4375 -7 C 7.40625 -7 7.390625 -6.984375 7.28125 -6.875 L 6.59375 -6.109375 C 6.5 -6.25 6.046875 -7 4.9375 -7 C 2.734375 -7 0.5 -4.796875 0.5 -2.5 C 0.5 -0.859375 1.671875 0.21875 3.1875 0.21875 C 4.046875 0.21875 4.796875 -0.171875 5.328125 -0.640625 C 6.25 -1.453125 6.421875 -2.34375 6.421875 -2.375 C 6.421875 -2.484375 6.3125 -2.484375 6.296875 -2.484375 C 6.234375 -2.484375 6.1875 -2.453125 6.171875 -2.375 C 6.078125 -2.09375 5.859375 -1.390625 5.171875 -0.8125 C 4.484375 -0.265625 3.859375 -0.09375 3.34375 -0.09375 C 2.453125 -0.09375 1.40625 -0.609375 1.40625 -2.15625 C 1.40625 -2.71875 1.609375 -4.328125 2.59375 -5.484375 C 3.203125 -6.1875 4.140625 -6.6875 5.015625 -6.6875 C 6.03125 -6.6875 6.625 -5.921875 6.625 -4.765625 C 6.625 -4.375 6.59375 -4.359375 6.59375 -4.265625 C 6.59375 -4.171875 6.703125 -4.171875 6.734375 -4.171875 C 6.859375 -4.171875 6.859375 -4.1875 6.921875 -4.359375 Z M 7.546875 -6.890625 "/>
+</g>
+<g id="h7c74c3646b-glyph-0-3">
+<path d="M 1.578125 -0.78125 C 1.484375 -0.390625 1.453125 -0.3125 0.671875 -0.3125 C 0.5 -0.3125 0.390625 -0.3125 0.390625 -0.125 C 0.390625 0 0.484375 0 0.671875 0 L 3.953125 0 C 6.015625 0 7.984375 -2.09375 7.984375 -4.265625 C 7.984375 -5.671875 7.140625 -6.78125 5.640625 -6.78125 L 2.3125 -6.78125 C 2.125 -6.78125 2.015625 -6.78125 2.015625 -6.59375 C 2.015625 -6.46875 2.109375 -6.46875 2.296875 -6.46875 C 2.4375 -6.46875 2.609375 -6.453125 2.734375 -6.453125 C 2.890625 -6.421875 2.953125 -6.40625 2.953125 -6.296875 C 2.953125 -6.25 2.9375 -6.21875 2.90625 -6.109375 Z M 3.71875 -6.09375 C 3.8125 -6.4375 3.828125 -6.46875 4.25 -6.46875 L 5.3125 -6.46875 C 6.296875 -6.46875 7.109375 -5.9375 7.109375 -4.640625 C 7.109375 -4.140625 6.921875 -2.515625 6.078125 -1.421875 C 5.78125 -1.0625 5 -0.3125 3.78125 -0.3125 L 2.65625 -0.3125 C 2.515625 -0.3125 2.5 -0.3125 2.4375 -0.3125 C 2.34375 -0.328125 2.3125 -0.34375 2.3125 -0.421875 C 2.3125 -0.453125 2.3125 -0.46875 2.359375 -0.640625 Z M 3.71875 -6.09375 "/>
+</g>
+<g id="h7c74c3646b-glyph-1-0">
+<path d="M 2.015625 -3.28125 C 2.078125 -3.40625 2.078125 -3.453125 2.078125 -3.5 C 2.078125 -3.71875 1.890625 -3.890625 1.671875 -3.890625 C 1.40625 -3.890625 1.328125 -3.671875 1.28125 -3.5625 L 0.375 -0.546875 C 0.359375 -0.53125 0.328125 -0.4375 0.328125 -0.4375 C 0.328125 -0.359375 0.546875 -0.28125 0.609375 -0.28125 C 0.65625 -0.28125 0.65625 -0.296875 0.703125 -0.40625 Z M 2.015625 -3.28125 "/>
+</g>
+</g>
+</defs>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000115347 34.015413 L -22.676948 0.00177896 L 52.157753 0.00177896 L 74.834816 34.015413 Z M 0.000115347 34.015413 L 11.340608 56.692476 L 86.175308 56.692476 L 74.834816 34.015413 M 86.175308 56.692476 L 63.498245 22.678842 L -11.340377 22.678842 L 11.340608 56.692476 M -22.676948 0.00177896 L -11.340377 22.678842 M 52.157753 0.00177896 L 63.498245 22.678842 " transform="matrix(0.996154, 0, 0, -0.996154, 40.636604, 73.728335)"/>
+<path fill="none" stroke-width="0.3985" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-dasharray="2.98883 2.98883" stroke-miterlimit="10" d="M -22.676948 0.00177896 L 0.000115347 34.015413 M 0.000115347 34.015413 L 74.834816 34.015413 " transform="matrix(0.996154, 0, 0, -0.996154, 40.636604, 73.728335)"/>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-0-0" x="36.914973" y="36.336704"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-0-1" x="6.51435" y="77.119242"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-0-2" x="88.693058" y="84.016612"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-0-3" x="118.691235" y="43.234073"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-0-0" x="46.817738" y="13.745927"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-1-0" x="54.261" y="10.144831"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-0-1" x="15.025488" y="54.868154"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-1-0" x="23.0515" y="51.267058"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-0-2" x="98.595823" y="62.105212"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-1-0" x="106.398696" y="58.504115"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-0-3" x="129.986623" y="20.982985"/>
+</g>
+<g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
+<use xlink:href="#h7c74c3646b-glyph-1-0" x="138.478835" y="17.381888"/>
+</g>
+</svg>
+</span>
+</div></div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AC'}=\overrightarrow{AC}$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AA'}=\overrightarrow{AD}$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AC}=\overrightarrow{AC'}$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}=\overrightarrow{AC'}$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hình hộp $ABCD.A&#x27;B&#x27;C&#x27;D&#x27;$ (minh họa như hình bên). Mệnh đề nào sau đây đúng?
+\begin{center}
+\begin{tikzpicture}[scale=.8,line join=round]
+\coordinate (A) at (0,1.5); \coordinate (B) at (-1,0); \coordinate (C) at (2.3,0); \coordinate (D) at (3.3,1.5);
+\coordinate (Ap) at (.5,2.5); \coordinate (Bp) at (-.5,1); \coordinate (Cp) at (2.8,1); \coordinate (Dp) at (3.8,2.5);
+\draw (A)--(B)--(C)--(D)--cycle (A)--(Ap)--(Dp)--(D) (Dp)--(Cp)--(Bp)--(Ap) (B)--(Bp) (C)--(Cp);
+\draw[dashed] (B)--(A) (A)--(D);
+\node[above] at (A){$A$};\node[left] at (B){$B$};\node[below] at (C){$C$};\node[right] at (D){$D$};
+\node[above] at (Ap){$A&#x27;$};\node[left] at (Bp){$B&#x27;$};\node[below] at (Cp){$C&#x27;$};\node[right] at (Dp){$D&#x27;$};
+\end{tikzpicture}
+\end{center}
+\choice{$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AC&#x27;}=\overrightarrow{AC}$}{$\overrightarrow{AB}+\overrightarrow{AC}+\overrightarrow{AA&#x27;}=\overrightarrow{AD}$}{$\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AC}=\overrightarrow{AC&#x27;}$}{\True $\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA&#x27;}=\overrightarrow{AC&#x27;}$}
+\loigiai{Trong hình hộp, đường chéo không gian thỏa mãn $\overrightarrow{AC&#x27;}=\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA&#x27;}$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Trong hình hộp, đường chéo không gian thỏa mãn $\overrightarrow{AC'}=\overrightarrow{AB}+\overrightarrow{AD}+\overrightarrow{AA'}$.</div></section>
+<section class="cau" id="c9" data-n="9" data-loai="mc" data-da="A"><header><span class="so">Câu 9</span></header><div class="de">Trong không gian $Oxyz$, cho hai vectơ $\vec a=(-2;3;-4)$ và $\vec b=(4;-2;-1)$. Tích vô hướng của $\vec a$ và $\vec b$ là:</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$-10$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$2$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$6$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$18$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Trong không gian $Oxyz$, cho hai vectơ $\vec a=(-2;3;-4)$ và $\vec b=(4;-2;-1)$. Tích vô hướng của $\vec a$ và $\vec b$ là:
+\choice{\True $-10$}{$2$}{$6$}{$18$}
+\loigiai{$\vec a\cdot\vec b=(-2)\cdot4+3\cdot(-2)+(-4)\cdot(-1)=-8-6+4=-10$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\vec a\cdot\vec b=(-2)\cdot4+3\cdot(-2)+(-4)\cdot(-1)=-8-6+4=-10$.</div></section>
+<section class="cau" id="c10" data-n="10" data-loai="mc" data-da="C"><header><span class="so">Câu 10</span></header><div class="de">Thống kê thời gian tự học trong ngày (tính bằng giờ) của $40$ học sinh được cho trong bảng sau:
+<div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Thời gian (giờ)</td><td>$[0;1)$</td><td>$[1;2)$</td><td>$[2;3)$</td><td>$[3;4)$</td><td>$[4;5)$</td></tr><tr><td>Số học sinh</td><td>$5$</td><td>$12$</td><td>$12$</td><td>$8$</td><td>$3$</td></tr></table></span>
+</div>
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên là:</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$1$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$4$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$5$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$40$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Thống kê thời gian tự học trong ngày (tính bằng giờ) của $40$ học sinh được cho trong bảng sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+Thời gian (giờ)&amp;$[0;1)$&amp;$[1;2)$&amp;$[2;3)$&amp;$[3;4)$&amp;$[4;5)$\\\hline
+Số học sinh&amp;$5$&amp;$12$&amp;$12$&amp;$8$&amp;$3$\\\hline
+\end{tabular}
+\end{center}
+Khoảng biến thiên của mẫu số liệu ghép nhóm trên là:
+\choice{$1$}{$4$}{\True $5$}{$40$}
+\loigiai{Khoảng biến thiên bằng cận trên của nhóm cuối trừ cận dưới của nhóm đầu: $R=5-0=5$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Khoảng biến thiên bằng cận trên của nhóm cuối trừ cận dưới của nhóm đầu: $R=5-0=5$.</div></section>
+<section class="cau" id="c11" data-n="11" data-loai="mc" data-da="A"><header><span class="so">Câu 11</span></header><div class="de">Cho mẫu số liệu ghép nhóm về chiều cao của $50$ cây giống sau $1$ tháng gieo trồng có các tứ phân vị $Q_1=13{,}7$ và $Q_3=19{,}6$. Khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu trên là:</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$5{,}9$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$16{,}6$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$33{,}3$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$29{,}5$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho mẫu số liệu ghép nhóm về chiều cao của $50$ cây giống sau $1$ tháng gieo trồng có các tứ phân vị $Q_1=13{,}7$ và $Q_3=19{,}6$. Khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu trên là:
+\choice{\True $5{,}9$}{$16{,}6$}{$33{,}3$}{$29{,}5$}
+\loigiai{$\Delta_Q=Q_3-Q_1=19{,}6-13{,}7=5{,}9$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> $\Delta_Q=Q_3-Q_1=19{,}6-13{,}7=5{,}9$.</div></section>
+<section class="cau" id="c12" data-n="12" data-loai="mc" data-da="D"><header><span class="so">Câu 12</span></header><div class="de">Khảo sát khối lượng của $30$ quả cam trong một lô hàng thu được phương sai của mẫu số liệu ghép nhóm là $s^2=18{,}49$. Độ lệch chuẩn của mẫu số liệu ghép nhóm đó bằng:</div><div class="pa cot4" role="group" aria-label="Phương án"><button type="button" class="p" data-k="A"><b>A</b><span>$4{,}7$</span></button><button type="button" class="p" data-k="B"><b>B</b><span>$0{,}14$</span></button><button type="button" class="p" data-k="C"><b>C</b><span>$12{,}9$</span></button><button type="button" class="p" data-k="D"><b>D</b><span>$4{,}3$</span></button></div><div class="cc"><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Khảo sát khối lượng của $30$ quả cam trong một lô hàng thu được phương sai của mẫu số liệu ghép nhóm là $s^2=18{,}49$. Độ lệch chuẩn của mẫu số liệu ghép nhóm đó bằng:
+\choice{$4{,}7$}{$0{,}14$}{$12{,}9$}{\True $4{,}3$}
+\loigiai{Độ lệch chuẩn là căn bậc hai của phương sai: $s=\sqrt{18{,}49}=4{,}3$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Độ lệch chuẩn là căn bậc hai của phương sai: $s=\sqrt{18{,}49}=4{,}3$.</div></section>
+<h2 class="phan">PHẦN II. Trắc nghiệm đúng/sai</h2>
+<section class="cau" id="c13" data-n="13" data-loai="tf" data-da="DDSS"><header><span class="so">Câu 1</span></header><div class="de">Cho hàm số $y=f(x)=-2x^3+3x^2+2$ có đồ thị $(C)$. Xét tính đúng/sai của các khẳng định sau:</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Đạo hàm của hàm số là $y'=-6x^2+6x$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Hàm số nghịch biến trên khoảng $(-2;0)$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Đồ thị hàm số $(C)$ có điểm cực tiểu là $A(0;2)$ và điểm cực đại là $B(-1;7)$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Phương trình $-2x^3+3x^2+2=m$ có một nghiệm duy nhất khi và chỉ khi $m&lt;2$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hàm số $y=f(x)=-2x^3+3x^2+2$ có đồ thị $(C)$. Xét tính đúng/sai của các khẳng định sau:
+\choiceTF
+{\True Đạo hàm của hàm số là $y&#x27;=-6x^2+6x$.}
+{\True Hàm số nghịch biến trên khoảng $(-2;0)$.}
+{Đồ thị hàm số $(C)$ có điểm cực tiểu là $A(0;2)$ và điểm cực đại là $B(-1;7)$.}
+{Phương trình $-2x^3+3x^2+2=m$ có một nghiệm duy nhất khi và chỉ khi $m&lt;2$.}
+\loigiai{Ta có $y&#x27;=-6x^2+6x=-6x(x-1)$. Đạo hàm âm trên $(-\infty;0)$, dương trên $(0;1)$ và âm trên $(1;+\infty)$ nên ý a, b đúng. Cực tiểu tại $(0;2)$, cực đại tại $(1;3)$, không phải $(-1;7)$ nên c sai. Đường thẳng $y=m$ cắt đồ thị đúng một điểm khi $m&lt;2$ hoặc $m&gt;3$, nên d sai.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ta có $y'=-6x^2+6x=-6x(x-1)$. Đạo hàm âm trên $(-\infty;0)$, dương trên $(0;1)$ và âm trên $(1;+\infty)$ nên ý a, b đúng. Cực tiểu tại $(0;2)$, cực đại tại $(1;3)$, không phải $(-1;7)$ nên c sai. Đường thẳng $y=m$ cắt đồ thị đúng một điểm khi $m&lt;2$ hoặc $m&gt;3$, nên d sai.</div></section>
+<section class="cau" id="c14" data-n="14" data-loai="tf" data-da="DDSD"><header><span class="so">Câu 2</span></header><div class="de">Khảo sát điểm kiểm tra môn Toán của hai lớp $12A$ và $12B$ thu được kết quả ở bảng số liệu ghép nhóm sau:
+<div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Khoảng điểm</td><td>$[5;6)$</td><td>$[6;7)$</td><td>$[7;8)$</td><td>$[8;9)$</td><td>$[9;10]$</td></tr><tr><td>Lớp 12A</td><td>3</td><td>12</td><td>14</td><td>8</td><td>3</td></tr><tr><td>Lớp 12B</td><td>2</td><td>9</td><td>15</td><td>12</td><td>2</td></tr></table></span>
+</div></div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Cỡ mẫu dữ liệu khảo sát của lớp $12A$ là $n_A=40$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Khoảng biến thiên của mẫu số liệu lớp $12B$ là $R_B=5$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Điểm trung bình kiểm tra của lớp $12A$ lớn hơn điểm trung bình kiểm tra của lớp $12B$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Độ lệch chuẩn của mẫu số liệu lớp $12B$ nhỏ hơn độ lệch chuẩn lớp $12A$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Khảo sát điểm kiểm tra môn Toán của hai lớp $12A$ và $12B$ thu được kết quả ở bảng số liệu ghép nhóm sau:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+Khoảng điểm&amp;$[5;6)$&amp;$[6;7)$&amp;$[7;8)$&amp;$[8;9)$&amp;$[9;10]$\\\hline
+Lớp 12A&amp;3&amp;12&amp;14&amp;8&amp;3\\\hline
+Lớp 12B&amp;2&amp;9&amp;15&amp;12&amp;2\\\hline
+\end{tabular}
+\end{center}
+\choiceTF
+{\True Cỡ mẫu dữ liệu khảo sát của lớp $12A$ là $n_A=40$.}
+{\True Khoảng biến thiên của mẫu số liệu lớp $12B$ là $R_B=5$.}
+{Điểm trung bình kiểm tra của lớp $12A$ lớn hơn điểm trung bình kiểm tra của lớp $12B$.}
+{\True Độ lệch chuẩn của mẫu số liệu lớp $12B$ nhỏ hơn độ lệch chuẩn lớp $12A$.}
+\loigiai{Cỡ mẫu lớp 12A là $3+12+14+8+3=40$. Khoảng biến thiên lấy theo hai đầu mút là $10-5=5$. Dùng trung điểm các lớp $5{,}5;6{,}5;7{,}5;8{,}5;9{,}5$, ta có $\overline{x}_A=7{,}4$ và $\overline{x}_B=7{,}575$, do đó ý c sai. Độ lệch chuẩn tương ứng xấp xỉ $1{,}044$ và $0{,}959$, nên ý d đúng.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Cỡ mẫu lớp 12A là $3+12+14+8+3=40$. Khoảng biến thiên lấy theo hai đầu mút là $10-5=5$. Dùng trung điểm các lớp $5{,}5;6{,}5;7{,}5;8{,}5;9{,}5$, ta có $\overline{x}_A=7{,}4$ và $\overline{x}_B=7{,}575$, do đó ý c sai. Độ lệch chuẩn tương ứng xấp xỉ $1{,}044$ và $0{,}959$, nên ý d đúng.</div></section>
+<section class="cau" id="c15" data-n="15" data-loai="tf" data-da="DDSD"><header><span class="so">Câu 3</span></header><div class="de">Trong không gian $Oxyz$, cho ba điểm $A(1;-3;2)$, $B(3;-1;-2)$, $C(5;10;-6)$.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Tọa độ của vectơ $\overrightarrow{BC}=(2;11;-4)$ và độ dài $BC=\sqrt{141}$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Tọa độ trọng tâm $G$ của tam giác $ABC$ là $G(3;2;-2)$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Tọa độ điểm $D$ sao cho tứ giác $ABCD$ là hình bình hành là $D(-1;-14;6)$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Điểm $M(a;b;c)$ nằm trên mặt phẳng $(Oxz)$ sao cho $MB^2+MC^2$ đạt giá trị nhỏ nhất, khi đó $a+b+c=0$.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Trong không gian $Oxyz$, cho ba điểm $A(1;-3;2)$, $B(3;-1;-2)$, $C(5;10;-6)$.
+\choiceTF
+{\True Tọa độ của vectơ $\overrightarrow{BC}=(2;11;-4)$ và độ dài $BC=\sqrt{141}$.}
+{\True Tọa độ trọng tâm $G$ của tam giác $ABC$ là $G(3;2;-2)$.}
+{Tọa độ điểm $D$ sao cho tứ giác $ABCD$ là hình bình hành là $D(-1;-14;6)$.}
+{\True Điểm $M(a;b;c)$ nằm trên mặt phẳng $(Oxz)$ sao cho $MB^2+MC^2$ đạt giá trị nhỏ nhất, khi đó $a+b+c=0$.}
+\loigiai{Ta có $\overrightarrow{BC}=C-B=(2;11;-4)$ và $BC=\sqrt{2^2+11^2+(-4)^2}=\sqrt{141}$. Trọng tâm có tọa độ $((1+3+5)/3;(-3-1+10)/3;(2-2-6)/3)=(3;2;-2)$. Với hình bình hành $ABCD$, $D=A+C-B=(3;8;-2)$ nên mệnh đề c sai. Trên mặt phẳng $y=0$, tổng bình phương khoảng cách từ $M$ đến $B,C$ nhỏ nhất khi $(a;c)$ là trung điểm của hình chiếu hai điểm này, tức $(4;-4)$; vậy $M(4;0;-4)$ và $a+b+c=0$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ta có $\overrightarrow{BC}=C-B=(2;11;-4)$ và $BC=\sqrt{2^2+11^2+(-4)^2}=\sqrt{141}$. Trọng tâm có tọa độ $((1+3+5)/3;(-3-1+10)/3;(2-2-6)/3)=(3;2;-2)$. Với hình bình hành $ABCD$, $D=A+C-B=(3;8;-2)$ nên mệnh đề c sai. Trên mặt phẳng $y=0$, tổng bình phương khoảng cách từ $M$ đến $B,C$ nhỏ nhất khi $(a;c)$ là trung điểm của hình chiếu hai điểm này, tức $(4;-4)$; vậy $M(4;0;-4)$ và $a+b+c=0$.</div></section>
+<section class="cau" id="c16" data-n="16" data-loai="tf" data-da="DDSD"><header><span class="so">Câu 4</span></header><div class="de">Một vật chuyển động theo quy luật $S(t)=-\dfrac{2}{3}t^3+4t^2+10t$, $(t\geq0)$ với $t$ (giây) là khoảng thời gian tính từ lúc vật bắt đầu chuyển động và $S$ (mét) là quãng đường vật chuyển động trong thời gian đó.</div><div class="ds"><div class="y" data-i="0"><span><b>a)</b> Vận tốc của chất điểm tại thời điểm $t=3$ (s) là $16$ (m/s).</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="1"><span><b>b)</b> Vật chuyển động sau $5$ (s) thì đứng yên.</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="2"><span><b>c)</b> Gia tốc của chất điểm tại thời điểm $t=2$ (s) là $4$ (m/s$^2$).</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div><div class="y" data-i="3"><span><b>d)</b> Trong khoảng thời gian $4$ giây, kể từ lúc bắt đầu chuyển động, vận tốc lớn nhất của chất điểm là $18$ (m/s).</span><span class="nut2"><button type="button" data-k="D">Đúng</button><button type="button" data-k="S">Sai</button></span></div></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Một vật chuyển động theo quy luật $S(t)=-\dfrac{2}{3}t^3+4t^2+10t$, $(t\geq0)$ với $t$ (giây) là khoảng thời gian tính từ lúc vật bắt đầu chuyển động và $S$ (mét) là quãng đường vật chuyển động trong thời gian đó.
+\choiceTF
+{\True Vận tốc của chất điểm tại thời điểm $t=3$ (s) là $16$ (m/s).}
+{\True Vật chuyển động sau $5$ (s) thì đứng yên.}
+{Gia tốc của chất điểm tại thời điểm $t=2$ (s) là $4$ (m/s$^2$).}
+{\True Trong khoảng thời gian $4$ giây, kể từ lúc bắt đầu chuyển động, vận tốc lớn nhất của chất điểm là $18$ (m/s).}
+\loigiai{Vận tốc $v(t)=S&#x27;(t)=-2t^2+8t+10$, gia tốc $a(t)=v&#x27;(t)=-4t+8$. Ta có $v(3)=16$, $v(5)=0$, $a(2)=0$ nên ý c sai. Trên $[0;4]$, $v$ là parabol quay xuống, đạt cực đại tại $t=2$ với $v(2)=18$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Vận tốc $v(t)=S'(t)=-2t^2+8t+10$, gia tốc $a(t)=v'(t)=-4t+8$. Ta có $v(3)=16$, $v(5)=0$, $a(2)=0$ nên ý c sai. Trên $[0;4]$, $v$ là parabol quay xuống, đạt cực đại tại $t=2$ với $v(2)=18$.</div></section>
+<h2 class="phan">PHẦN III. Trả lời ngắn</h2>
+<section class="cau" id="c17" data-n="17" data-loai="sa" data-da="-2"><header><span class="so">Câu 1</span></header><div class="de">Cho hàm số bậc ba $y=ax^3+bx^2+cx+d$ ($a\ne0$) có đồ thị đi qua điểm $A(0;-2)$ và đạt cực trị tại các điểm $x_1=1$, $x_2=3$. Tính $y(3)$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 1"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hàm số bậc ba $y=ax^3+bx^2+cx+d$ ($a\ne0$) có đồ thị đi qua điểm $A(0;-2)$ và đạt cực trị tại các điểm $x_1=1$, $x_2=3$. Tính $y(3)$.
+\shortans{$-2$}
+\loigiai{Ta có $y&#x27;=3a(x-1)(x-3)$. Suy ra $y=a(x^3/3-2x^2+3x)+d$. Vì đồ thị đi qua $A(0;-2)$ nên $d=-2$. Thay $x=3$ được $y(3)=a(9-18+9)-2=-2$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ta có $y'=3a(x-1)(x-3)$. Suy ra $y=a(x^3/3-2x^2+3x)+d$. Vì đồ thị đi qua $A(0;-2)$ nên $d=-2$. Thay $x=3$ được $y(3)=a(9-18+9)-2=-2$.</div></section>
+<section class="cau" id="c18" data-n="18" data-loai="sa" data-da="3"><header><span class="so">Câu 2</span></header><div class="de">Một bể chứa nước mưa dạng hình hộp chữ nhật không nắp có thể tích bằng $144\,\mathrm{m}^3$. Đáy bể là hình chữ nhật có chiều dài gấp ba chiều rộng. Tính chiều cao của bể (theo đơn vị mét) để diện tích bề mặt toàn phần của bể (bao gồm diện tích xung quanh và diện tích đáy) đạt giá trị nhỏ nhất.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 2"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Một bể chứa nước mưa dạng hình hộp chữ nhật không nắp có thể tích bằng $144\,\mathrm{m}^3$. Đáy bể là hình chữ nhật có chiều dài gấp ba chiều rộng. Tính chiều cao của bể (theo đơn vị mét) để diện tích bề mặt toàn phần của bể (bao gồm diện tích xung quanh và diện tích đáy) đạt giá trị nhỏ nhất.
+\shortans{$3$}
+\loigiai{Gọi chiều rộng đáy là $x&gt;0$, chiều dài là $3x$, chiều cao là $h$. Thể tích cho $3x^2h=144$, nên $h=48/x^2$. Diện tích cần tối thiểu là $S=3x^2+2(3xh+xh)=3x^2+8xh=3x^2+384/x$. Ta có $S&#x27;=6x-384/x^2=0$ khi $x^3=64$, tức $x=4$. Khi đó $h=48/16=3$ mét.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Gọi chiều rộng đáy là $x&gt;0$, chiều dài là $3x$, chiều cao là $h$. Thể tích cho $3x^2h=144$, nên $h=48/x^2$. Diện tích cần tối thiểu là $S=3x^2+2(3xh+xh)=3x^2+8xh=3x^2+384/x$. Ta có $S'=6x-384/x^2=0$ khi $x^3=64$, tức $x=4$. Khi đó $h=48/16=3$ mét.</div></section>
+<section class="cau" id="c19" data-n="19" data-loai="sa" data-da="3,5"><header><span class="so">Câu 3</span></header><div class="de">Cho hàm số $y=\dfrac{x^2}{x-2}$ có đồ thị $(C)$ và parabol $(P):y=ax^2+bx+c$ đi qua điểm cực đại của $(C)$ và có đỉnh là điểm cực tiểu của $(C)$. Tính $a+b+c$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 3"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Cho hàm số $y=\dfrac{x^2}{x-2}$ có đồ thị $(C)$ và parabol $(P):y=ax^2+bx+c$ đi qua điểm cực đại của $(C)$ và có đỉnh là điểm cực tiểu của $(C)$. Tính $a+b+c$.
+\shortans{$3{,}5$}
+\loigiai{Ta có $y&#x27;=\dfrac{x(x-4)}{(x-2)^2}$. Hàm số đạt cực đại tại $(0;0)$ và cực tiểu tại $(4;8)$. Parabol có đỉnh $(4;8)$ nên $y=a(x-4)^2+8$. Đi qua $(0;0)$ suy ra $16a+8=0$, $a=-1/2$. Do đó $y=-\frac12x^2+4x$, tức $a+b+c=-\frac12+4+0=3{,}5$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Ta có $y'=\dfrac{x(x-4)}{(x-2)^2}$. Hàm số đạt cực đại tại $(0;0)$ và cực tiểu tại $(4;8)$. Parabol có đỉnh $(4;8)$ nên $y=a(x-4)^2+8$. Đi qua $(0;0)$ suy ra $16a+8=0$, $a=-1/2$. Do đó $y=-\frac12x^2+4x$, tức $a+b+c=-\frac12+4+0=3{,}5$.</div></section>
+<section class="cau" id="c20" data-n="20" data-loai="sa" data-da="36"><header><span class="so">Câu 4</span></header><div class="de">Trong không gian $Oxyz$ (đơn vị đo kilômét), một thiết bị bay không người lái (drone) cất cánh từ điểm $A(2;5;-3)$ và bay thẳng đều đến điểm $B(5;8;3)$ trong vòng $3$ phút. Giữ nguyên vận tốc và hướng bay, sau $5$ phút tiếp theo drone sẽ đến vị trí điểm $C(x_0;y_0;z_0)$. Tính giá trị của biểu thức $x_0+y_0+z_0$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 4"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Trong không gian $Oxyz$ (đơn vị đo kilômét), một thiết bị bay không người lái (drone) cất cánh từ điểm $A(2;5;-3)$ và bay thẳng đều đến điểm $B(5;8;3)$ trong vòng $3$ phút. Giữ nguyên vận tốc và hướng bay, sau $5$ phút tiếp theo drone sẽ đến vị trí điểm $C(x_0;y_0;z_0)$. Tính giá trị của biểu thức $x_0+y_0+z_0$.
+\shortans{$36$}
+\loigiai{Trong $3$ phút, vectơ dịch chuyển là $\overrightarrow{AB}=(3;3;6)$ nên vận tốc theo phút là $(1;1;2)$. Sau $5$ phút tiếp theo, drone dịch chuyển $(5;5;10)$. Vì thế $C=B+(5;5;10)=(10;13;13)$ và $x_0+y_0+z_0=36$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Trong $3$ phút, vectơ dịch chuyển là $\overrightarrow{AB}=(3;3;6)$ nên vận tốc theo phút là $(1;1;2)$. Sau $5$ phút tiếp theo, drone dịch chuyển $(5;5;10)$. Vì thế $C=B+(5;5;10)=(10;13;13)$ và $x_0+y_0+z_0=36$.</div></section>
+<section class="cau" id="c21" data-n="21" data-loai="sa" data-da="1"><header><span class="so">Câu 5</span></header><div class="de">Trong không gian $Oxyz$, tam giác $ABC$ có các đỉnh $A(-5;3;-1)$, $B(1;0;2)$ và $C(8;-9;11)$. Điểm $M(a;b;c)$ thuộc miền trong tam giác $ABC$ sao cho tam giác $MBC$ có diện tích bằng $2$ lần diện tích tam giác $MAC$ và bằng $3$ lần diện tích tam giác $MAB$. Tính $a+b+c$.</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 5"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Trong không gian $Oxyz$, tam giác $ABC$ có các đỉnh $A(-5;3;-1)$, $B(1;0;2)$ và $C(8;-9;11)$. Điểm $M(a;b;c)$ thuộc miền trong tam giác $ABC$ sao cho tam giác $MBC$ có diện tích bằng $2$ lần diện tích tam giác $MAC$ và bằng $3$ lần diện tích tam giác $MAB$. Tính $a+b+c$.
+\shortans{$1$}
+\loigiai{Tỉ số diện tích $S_{MBC}:S_{MAC}:S_{MAB}=2:1:2/3=6:3:2$. Tọa độ điểm trong tam giác theo tọa độ barycentric có trọng số tương ứng tại $A,B,C$ là $6:3:2$. Do đó $M=(6A+3B+2C)/11=(-1;0;2)$ và $a+b+c=1$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Tỉ số diện tích $S_{MBC}:S_{MAC}:S_{MAB}=2:1:2/3=6:3:2$. Tọa độ điểm trong tam giác theo tọa độ barycentric có trọng số tương ứng tại $A,B,C$ là $6:3:2$. Do đó $M=(6A+3B+2C)/11=(-1;0;2)$ và $a+b+c=1$.</div></section>
+<section class="cau" id="c22" data-n="22" data-loai="sa" data-da="7,31"><header><span class="so">Câu 6</span></header><div class="de">Thống kê thời gian di chuyển từ nhà đến trường (phút) của $50$ học sinh được cho bởi bảng số liệu ghép nhóm:
+<div class="giua">
+<span class="cuon"><table class="bang"><tr><td>Thời gian (phút)</td><td>$[10;15)$</td><td>$[15;20)$</td><td>$[20;25)$</td><td>$[25;30)$</td><td>$[30;35)$</td></tr><tr><td>Số học sinh</td><td>7</td><td>16</td><td>18</td><td>6</td><td>3</td></tr></table></span>
+</div>
+Tính khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần trăm).</div><div class="ngan"><label>Đáp số: <input inputmode="text" autocomplete="off" maxlength="4" aria-label="Đáp số câu 6"></label></div><div class="cc"><button type="button" class="kt">Kiểm tra</button><button type="button" class="lgb" aria-expanded="false">Xem lời giải</button><button type="button" class="tex" data-tex="Thống kê thời gian di chuyển từ nhà đến trường (phút) của $50$ học sinh được cho bởi bảng số liệu ghép nhóm:
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}\hline
+Thời gian (phút)&amp;$[10;15)$&amp;$[15;20)$&amp;$[20;25)$&amp;$[25;30)$&amp;$[30;35)$\\\hline
+Số học sinh&amp;7&amp;16&amp;18&amp;6&amp;3\\\hline
+\end{tabular}
+\end{center}
+Tính khoảng tứ phân vị $\Delta_Q$ của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần trăm).
+\shortans{$7{,}31$}
+\loigiai{Tần số tích lũy là $7,23,41,47,50$. Với $n=50$, vị trí $Q_1$ là $n/4=12{,}5$, thuộc nhóm $[15;20)$. Suy ra $Q_1=15+\dfrac{12{,}5-7}{16}\cdot5=16{,}71875$. Vị trí $Q_3$ là $3n/4=37{,}5$, thuộc nhóm $[20;25)$. Suy ra $Q_3=20+\dfrac{37{,}5-23}{18}\cdot5\approx24{,}02778$. Vậy $\Delta_Q=Q_3-Q_1\approx7{,}31$.}">Chép mã LaTeX</button></div><p class="bao" role="status"></p><div class="lg" hidden><b>Lời giải.</b> Tần số tích lũy là $7,23,41,47,50$. Với $n=50$, vị trí $Q_1$ là $n/4=12{,}5$, thuộc nhóm $[15;20)$. Suy ra $Q_1=15+\dfrac{12{,}5-7}{16}\cdot5=16{,}71875$. Vị trí $Q_3$ là $3n/4=37{,}5$, thuộc nhóm $[20;25)$. Suy ra $Q_3=20+\dfrac{37{,}5-23}{18}\cdot5\approx24{,}02778$. Vậy $\Delta_Q=Q_3-Q_1\approx7{,}31$.</div></section>
+</main>
+<footer></footer>
+<script id="du-lieu" type="application/json">{"ban": "bai-giang", "ma": "toan12-hk1-2604", "ten": "ĐỀ KIỂM TRA CUỐI HỌC KỲ I - TOÁN 12 - MÃ ĐỀ 2604", "phut": 90, "gas": "", "tong": 10.0, "coTuLuan": false}</script>
+<script>
+(function(){
+'use strict';
+var D=JSON.parse(document.getElementById('du-lieu').textContent),than=document.getElementById('than'),cc=document.getElementById('cong-cu');
+var CAU=[].slice.call(document.querySelectorAll('.cau'));
+var KHOA='de-toan:'+location.pathname+':'+D.ma+':'+D.ban;
+function doc(){try{return JSON.parse(localStorage.getItem(KHOA)||'null')}catch(e){return null}}
+function ghi(o){try{localStorage.setItem(KHOA,JSON.stringify(o))}catch(e){}}
+function tao(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function nut(x,f,cha,c){var b=tao('button',c,x);b.type='button';b.addEventListener('click',f);(cha||cc).append(b);return b}
+function so(v){return String(v).replace(/\s/g,'').replace('−','-').replace(',','.')}
+function bang(a,b){a=so(a);b=so(b);if(a==='')return false;return a===b||(!isNaN(a)&&!isNaN(b)&&Math.abs(a-b)<1e-9)}
+/* đọc / đặt câu trả lời của một câu */
+function lay(c){var l=c.dataset.loai,x;
+  if(l==='mc'){x=c.querySelector('.p.chon');return x?x.dataset.k:''}
+  if(l==='tf')return [].map.call(c.querySelectorAll('.y'),function(y){var b=y.querySelector('.chon');return b?b.dataset.k:'-'}).join('');
+  x=c.querySelector('input,textarea');return x?x.value.trim():''}
+function dat(c,v){var l=c.dataset.loai;if(!v)return;
+  if(l==='mc'){var p=c.querySelector('.p[data-k="'+v+'"]');if(p)p.classList.add('chon')}
+  else if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){var b=y.querySelector('[data-k="'+v[i]+'"]');if(b)b.classList.add('chon')});
+  else c.querySelector('input,textarea').value=v}
+function daLam(c){var v=lay(c);return c.dataset.loai==='tf'?/[DS]/.test(v):v!==''}
+function diemCau(l,v,k){
+  if(l==='mc')return v===k?.25:0;
+  if(l==='sa')return bang(v,k)?.5:0;
+  if(l==='tf'){var n=0;for(var i=0;i<4;i++)n+=v[i]===k[i];return [0,.1,.25,.5,1][n]}
+  return 0}
+function chuDA(l,k){return l==='tf'?k.split('').map(function(x,i){return 'abcd'[i]+') '+(x==='D'?'Đúng':'Sai')}).join(' · '):k}
+/* tô đúng/sai; lo = lộ cả đáp án đúng */
+function to(c,lo){var l=c.dataset.loai,k=c.dataset.da,v=lay(c);
+  if(l==='mc')c.querySelectorAll('.p').forEach(function(p){p.classList.toggle('dung',p.dataset.k===k&&(lo||v===k));p.classList.toggle('sai',p.dataset.k===v&&v!==k)});
+  if(l==='tf')c.querySelectorAll('.y').forEach(function(y,i){y.querySelectorAll('button').forEach(function(b){var ch=b.classList.contains('chon');b.classList.toggle('dung',b.dataset.k===k[i]&&(lo||ch));b.classList.toggle('sai',ch&&b.dataset.k!==k[i])})});
+  if(l==='sa'){var i=c.querySelector('input');i.classList.toggle('dung',bang(v,k));i.classList.toggle('sai',v!==''&&!bang(v,k))}}
+function boTo(c){c.querySelectorAll('.dung,.sai').forEach(function(x){x.classList.remove('dung','sai')});var b=c.querySelector('.bao');if(b)b.textContent=''}
+function dungHet(c){var l=c.dataset.loai;return l==='tf'?lay(c)===c.dataset.da:l==='sa'?bang(lay(c),c.dataset.da):lay(c)===c.dataset.da}
+var khoa=false,saiKhiDoi=function(){};
+than.addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;var c=b.closest('.cau');if(!c)return;
+  if(b.classList.contains('p')){
+    if(khoa||c.dataset.xong)return;
+    c.querySelectorAll('.p').forEach(function(x){x.classList.toggle('chon',x===b)});
+    if(D.ban!=='lam-bai')kiem(c);saiKhiDoi(c);
+  }else if(b.parentNode.classList.contains('nut2')){
+    if(khoa||c.dataset.xong)return;
+    boTo(c);b.parentNode.querySelectorAll('button').forEach(function(x){x.classList.toggle('chon',x===b)});saiKhiDoi(c);
+  }else if(b.classList.contains('kt'))kiem(c);
+  else if(b.classList.contains('hd')){to(c,true);c.querySelector('.bao').textContent='Đáp án: '+chuDA(c.dataset.loai,c.dataset.da)}
+  else if(b.classList.contains('lgb'))moLG(c,c.querySelector('.lg').hidden);
+  else if(b.classList.contains('tex')){var t='\\begin{ex}'+b.dataset.tex+'\n\\end{ex}';
+    var ok=function(){b.textContent='Đã chép ✓';setTimeout(function(){b.textContent='Chép mã LaTeX'},1500)};
+    var tay=function(){var a=tao('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove();ok()};
+    if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,tay);else tay()}
+});
+than.addEventListener('input',function(ev){var c=ev.target.closest('.cau');if(c){boTo(c);saiKhiDoi(c)}});
+than.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&ev.target.tagName==='INPUT'){var c=ev.target.closest('.cau');if(c&&c.dataset.da!==undefined&&D.ban!=='lam-bai')kiem(c)}});
+function moLG(c,mo){var g=c.querySelector('.lg'),b=c.querySelector('.lgb');if(!g)return;g.hidden=!mo;b.textContent=mo?'Ẩn lời giải':'Xem lời giải';b.setAttribute('aria-expanded',mo)}
+function kiem(c){var bao=c.querySelector('.bao');
+  if(!daLam(c)||(c.dataset.loai==='tf'&&/-/.test(lay(c)))){bao.textContent='Em trả lời đủ rồi bấm Kiểm tra nhé.';return}
+  var ok=dungHet(c);to(c,D.ban==='luyen-tap');
+  bao.textContent=ok?'✓ Chính xác!':D.ban==='luyen-tap'?'✗ Chưa đúng. Đáp án: '+chuDA(c.dataset.loai,c.dataset.da):'✗ Chưa đúng, em thử lại.';
+  if(D.ban==='luyen-tap'){c.dataset.xong=ok?'dung':'sai';moLG(c,true)}
+  saiKhiDoi(c)}
+/* ===== Bài giảng ===== */
+function baiGiang(){
+  var het=nut('Hiện tất cả lời giải',function(){var mo=het.getAttribute('aria-pressed')!=='true';het.setAttribute('aria-pressed',mo);het.textContent=mo?'Ẩn tất cả lời giải':'Hiện tất cả lời giải';CAU.forEach(function(c){moLG(c,mo)})});
+  than.prepend(bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}));
+}
+function bangSo(f){var d=tao('nav','bangso'),truoc='';d.setAttribute('aria-label','Danh sách câu');var p=0;
+  CAU.forEach(function(c){if(c.dataset.loai!==truoc){truoc=c.dataset.loai;p++;d.append(tao('i','',['','I','II','III','IV','V','VI'][p]))}
+    var b=nut(c.querySelector('.so').textContent.replace('Câu ',''),function(){f(c)},d);b.dataset.c=c.dataset.n;b.setAttribute('aria-label','Phần '+p+' câu '+b.textContent)});
+  return d}
+function nutSo(c){return than.querySelector('.bangso [data-c="'+c.dataset.n+'"]')}
+/* ===== Luyện tập ===== */
+function luyenTap(){
+  var st=doc()||{i:0,v:{},x:{}},bs=bangSo(function(c){den(CAU.indexOf(c))}),dem=tao('span');
+  than.prepend(bs);cc.append(dem);
+  nut('Làm lại',function(){try{localStorage.removeItem(KHOA)}catch(e){}location.reload()});
+  document.querySelectorAll('.phan').forEach(function(h){h.hidden=true});
+  var d=tao('div','dieu');nut('← Câu trước',function(){den(i-1)},d,'nutto');nut('Câu sau →',function(){den(i+1)},d,'nutto');than.append(d);
+  CAU.forEach(function(c){dat(c,st.v[c.dataset.n]);if(st.x[c.dataset.n]){c.dataset.xong=st.x[c.dataset.n];to(c,true);moLG(c,true);var n=c.querySelector('input');if(n)n.readOnly=true}});
+  var i=Math.min(st.i||0,CAU.length-1);
+  function cap(){var x=0,y=0;CAU.forEach(function(c){var b=nutSo(c),k=c.dataset.xong;b.classList.toggle('dung',k==='dung');b.classList.toggle('sai',k==='sai');b.classList.toggle('nay',CAU[i]===c);if(k){y++;x+=k==='dung'}});dem.textContent='Đúng '+x+'/'+y+' · đã làm '+y+'/'+CAU.length}
+  function luu(){st={i:i,v:{},x:{}};CAU.forEach(function(c){st.v[c.dataset.n]=lay(c);if(c.dataset.xong)st.x[c.dataset.n]=c.dataset.xong});ghi(st)}
+  function den(k){if(k<0||k>=CAU.length)return;i=k;CAU.forEach(function(c,j){c.hidden=j!==i});d.children[0].disabled=i===0;d.children[1].disabled=i===CAU.length-1;cap();luu()}
+  saiKhiDoi=function(c){if(c.dataset.xong){var n=c.querySelector('input');if(n)n.readOnly=true}cap();luu()};
+  den(i)}
+/* ===== Làm bài ===== */
+function lamBai(){
+  var st=doc()||{},dh=tao('span','dongho'),gio;cc.append(dh);
+  var bs=bangSo(function(c){c.scrollIntoView({behavior:'smooth'})}),kq=tao('div','the'),dau=tao('form','the'),nop;
+  kq.hidden=true;
+  dau.innerHTML='<h2>Thông tin thí sinh</h2><label>Họ và tên<input name="ten" required maxlength="80" autocomplete="name"></label><label>Lớp<input name="lop" required maxlength="20"></label><p></p><button class="nutto">Bắt đầu làm bài</button>';
+  dau.querySelector('p').textContent='Thời gian '+D.phut+' phút, tính từ lúc bấm Bắt đầu. Hết giờ bài tự nộp. Tải lại trang không mất bài.'+(D.gas?' Họ tên, lớp và bài làm được gửi về bảng điểm của giáo viên.':'');
+  than.prepend(dau,kq,bs);
+  nop=nut('Nộp bài',function(){var t=CAU.filter(function(c){return !daLam(c)}).length;
+    if(!nop.dataset.hoi){nop.dataset.hoi=1;nop.textContent=(t?'Còn '+t+' câu trống. ':'')+'Bấm lần nữa để nộp';setTimeout(function(){delete nop.dataset.hoi;nop.textContent='Nộp bài'},5000);return}
+    ketThuc()},than,'nutto');
+  function hien(m){[].forEach.call(than.children,function(x){if(x!==dau&&x!==kq)x.hidden=!m});dau.hidden=m}
+  function tick(){var c=Math.ceil((st.het-Date.now())/1000);if(c<=0){dh.textContent='HẾT GIỜ';ketThuc();return}
+    dh.textContent=('0'+Math.floor(c/60)).slice(-2)+':'+('0'+c%60).slice(-2)}
+  function chay(){hien(true);CAU.forEach(function(c){dat(c,(st.v||{})[c.dataset.n])});CAU.forEach(dau1);gio=setInterval(tick,500);tick()}
+  function dau1(c){nutSo(c).classList.toggle('day',daLam(c))}
+  function gom(){var v={};CAU.forEach(function(c){v[c.dataset.n]=lay(c)});return v}
+  saiKhiDoi=function(c){dau1(c);st.v=gom();ghi(st)};
+  dau.addEventListener('submit',function(ev){ev.preventDefault();st={ten:dau.ten.value.trim(),lop:dau.lop.value.trim(),het:Date.now()+D.phut*6e4,bat:Date.now(),luot:Date.now().toString(36)+Math.random().toString(36).slice(2,9),v:{}};if(!st.ten||!st.lop)return;ghi(st);chay()});
+  function khoaBai(){khoa=true;clearInterval(gio);dh.textContent='ĐÃ NỘP';nop.hidden=true;CAU.forEach(function(c){c.querySelectorAll('input,textarea').forEach(function(x){x.readOnly=true})})}
+  function ketThuc(){if(st.nop)return;st.v=gom();st.nop=Date.now();ghi(st);khoaBai();cham()}
+  function ra(o){st.kq=o;ghi(st);kq.hidden=false;kq.textContent='';
+    kq.append(tao('h2','','Kết quả của '+st.ten+' ('+st.lop+')'));
+    var f=function(x){return (Math.round(x*100)/100).toLocaleString('vi-VN')};
+    kq.append(tao('p','diem',f(o.diem)+' / '+f(o.tong)+' điểm'));
+    if(o.tong>0&&o.tong!==10)kq.append(tao('p','','Quy về thang 10: '+f(o.diem/o.tong*10)));
+    if(D.coTuLuan)kq.append(tao('p','','Chưa gồm phần tự luận, thầy cô chấm riêng.'));
+    CAU.forEach(function(c){var r=(o.cau||{})[c.dataset.n],b=nutSo(c);if(r===undefined)return;b.classList.remove('day');b.classList.add(r==='dung'?'dung':'sai');
+      if(c.dataset.da!==undefined)to(c,true);else if(c.dataset.loai==='mc'){var p=c.querySelector('.p.chon');if(p)p.classList.add(r==='dung'?'dung':'sai')}});
+    kq.scrollIntoView()}
+  function cho(x,lai){kq.hidden=false;kq.textContent='';kq.append(tao('p','',x));if(lai)nut('Gửi lại',cham,kq,'nutto')}
+  var dang=false;
+  function cham(){
+    if(!D.gas){var o={diem:0,tong:0,cau:{}},m={mc:.25,tf:1,sa:.5,tl:0};CAU.forEach(function(c){var l=c.dataset.loai,s=diemCau(l,st.v[c.dataset.n]||'',c.dataset.da);o.diem+=s;o.tong+=m[l];if(l!=='tl')o.cau[c.dataset.n]=s===m[l]?'dung':'sai'});ra(o);return}
+    if(dang)return;dang=true;cho('Đang gửi bài…');
+    /* text/plain để trình duyệt không hỏi trước (preflight), Apps Script không trả lời loại yêu cầu đó */
+    fetch(D.gas,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({ma:D.ma,ten:st.ten,lop:st.lop,luot:st.luot,giay:Math.round((st.nop-st.bat)/1000),v:st.v})})
+    .then(function(r){return r.json()}).then(function(o){dang=false;if(o.loi)cho('Máy chủ báo: '+o.loi+'. Em báo thầy cô, bài vẫn được giữ trên máy này.',true);else ra(o)})
+    .catch(function(){dang=false;cho('Chưa gửi được, có thể do mạng. Em giữ nguyên trang này, bài sẽ tự gửi lại khi có mạng.',true)})}
+  window.addEventListener('online',function(){if(st.nop&&!st.kq)cham()});
+  if(st.nop){chay();khoaBai();if(st.kq)ra(st.kq);else cham()}else if(st.het)chay();else hien(false)}
+/* ===== Trình chiếu ===== */
+function trinhChieu(){
+  var i=0,co=1.5,dem=tao('span'),net={},cv=tao('canvas'),but=false,g;cv.id='ve';than.append(cv);
+  var t=nut('◀',function(){den(i-1)});t.setAttribute('aria-label','Câu trước');cc.append(dem);
+  var s=nut('▶',function(){den(i+1)});s.setAttribute('aria-label','Câu sau');
+  nut('A−',function(){cỡ(-.15)});nut('A+',function(){cỡ(.15)});
+  var b=nut('Bút',function(){but=!but;b.setAttribute('aria-pressed',but);cv.classList.toggle('bat',but)});b.setAttribute('aria-pressed',false);
+  nut('Xóa nét',function(){net[i]=[];ve()});
+  var dhb=nut('Bấm giờ',function(){if(g){clearInterval(g);g=null;dhb.textContent='Bấm giờ';return}var h=Date.now()+12e4;g=setInterval(function f(){var c=Math.max(0,Math.ceil((h-Date.now())/1000));dhb.textContent=Math.floor(c/60)+':'+('0'+c%60).slice(-2);if(!c){clearInterval(g);g=null;dhb.textContent='Hết giờ'}},250)});
+  nut('Toàn màn hình',function(){if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen()});
+  function cỡ(d){co=Math.min(3,Math.max(.8,co+d));document.body.style.setProperty('--co',co);setTimeout(ve,60)}
+  function den(k){if(k<0||k>=CAU.length)return;CAU[i].classList.remove('nay');i=k;CAU[i].classList.add('nay');than.scrollTop=0;dem.textContent=(i+1)+'/'+CAU.length;ve()}
+  function ve(){var w=than.clientWidth,h=Math.max(than.clientHeight,CAU[i].offsetHeight+20),r=window.devicePixelRatio||1;cv.style.width=w+'px';cv.style.height=h+'px';cv.width=w*r;cv.height=h*r;var x=cv.getContext('2d');x.scale(r,r);x.strokeStyle='#C62828';x.lineWidth=3;x.lineCap=x.lineJoin='round';(net[i]||[]).forEach(function(n){x.beginPath();n.forEach(function(p,j){j?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1])});x.stroke()})}
+  var dangVe=null;
+  cv.addEventListener('pointerdown',function(e){if(!but)return;cv.setPointerCapture(e.pointerId);dangVe=[[e.offsetX,e.offsetY]];(net[i]=net[i]||[]).push(dangVe)});
+  cv.addEventListener('pointermove',function(e){if(dangVe){dangVe.push([e.offsetX,e.offsetY]);ve()}});
+  ['pointerup','pointercancel'].forEach(function(n){cv.addEventListener(n,function(){dangVe=null})});
+  document.addEventListener('keydown',function(e){if(/INPUT|TEXTAREA/.test(e.target.tagName))return;if(e.key==='ArrowRight'||e.key==='PageDown')den(i+1);if(e.key==='ArrowLeft'||e.key==='PageUp')den(i-1)});
+  window.addEventListener('resize',ve);than.addEventListener('click',function(){setTimeout(ve,30)});den(0)}
+({'bai-giang':baiGiang,'luyen-tap':luyenTap,'lam-bai':lamBai,'trinh-chieu':trinhChieu})[D.ban]();
+})();
+
+</script>
+</body>
+</html>
